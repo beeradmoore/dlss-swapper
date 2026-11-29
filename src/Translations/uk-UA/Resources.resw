@@ -163,7 +163,7 @@
     <value>Рекомендовано NVIDIA</value>
   </data>
   <data name="DLSS_Preset_Default" xml:space="preserve">
-    <value>За замовчуванням</value>
+    <value>Типовий</value>
   </data>
   <data name="DLSS_Preset_Letter" xml:space="preserve">
     <value>Пресет {0}</value>
@@ -175,28 +175,28 @@
     <value>Не вдалося запустити DLSS Swapper</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial1" xml:space="preserve">
-    <value>Будь ласка, відкрийте</value>
+    <value>Будь ласка, повідомте про</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial2" xml:space="preserve">
-    <value>нову проблему</value>
+    <value>проблему</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial3" xml:space="preserve">
-    <value> у репозиторії DLSS Swapper на GitHub та надайте наступну інформацію в розділі додаткового контексту.</value>
+    <value> у репозиторії DLSS Swapper на GitHub і додайте наведені нижче відомості в розділ «Additional context».</value>
   </data>
   <data name="FailedToLaunchPage_WindowTitle" xml:space="preserve">
     <value>Не вдалося запустити</value>
   </data>
   <data name="Game_AreYouSureRemoveCustomCover" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити власне зображення обкладинки?</value>
+    <value>Справді вилучити власне зображення обкладинки?</value>
   </data>
   <data name="Game_CurrentlyProcessing" xml:space="preserve">
     <value>Гра зараз обробляється</value>
   </data>
   <data name="Game_CustomCoverRemove" xml:space="preserve">
-    <value>Видалити власну обкладинку?</value>
+    <value>Вилучити власну обкладинку?</value>
   </data>
   <data name="GameHistoryControl_AssetTypeHeader" xml:space="preserve">
-    <value>Тип ресурсу</value>
+    <value>Тип DLL</value>
   </data>
   <data name="GameHistoryControl_EventTimeHeader" xml:space="preserve">
     <value>Час події</value>
@@ -272,10 +272,10 @@
     <value>Інформація про пресет DLSS</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_Tooltip" xml:space="preserve">
-    <value>Встановлення пресету DLSS не гарантує його використання.</value>
+    <value>Вибір пресету DLSS не гарантує, що гра його використовуватиме.</value>
   </data>
   <data name="GamePage_Favorited" xml:space="preserve">
-    <value>В обраних</value>
+    <value>В обраному</value>
   </data>
   <data name="GamePage_History" xml:space="preserve">
     <value>Історія</value>
@@ -290,10 +290,10 @@
     <value>Запустити</value>
   </data>
   <data name="GamePage_ManuallyAdded_CantBeRemoved" xml:space="preserve">
-    <value>Цю гру не додано вручну і її не можна видалити.</value>
+    <value>Цю гру додано не вручну, тому її не можна вилучити.</value>
   </data>
   <data name="GamePage_ManuallyAdded_RemoveGameTemplate" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити "{0}" з DLSS Swapper? Це не внесе жодних змін у файли DLSS, які вже були замінені.</value>
+    <value>Справді вилучити «{0}» з DLSS Swapper? Уже замінені файли DLSS залишаться без змін.</value>
   </data>
   <data name="GamePage_MultipleDllFound_Notice" xml:space="preserve">
     <value>Нижче показано кілька знайдених DLL. Ви все ще зможете замінювати та відновлювати DLL як завжди, оскільки ми виконуватимемо ці дії з усіма DLL одночасно. Однак, оскільки ми не знаємо, яка з цих DLL використовується грою, показана версія першої виявленої DLL.</value>
@@ -305,7 +305,7 @@
     <value>Знайдено кілька {0} DLL</value>
   </data>
   <data name="GamePage_NoDllsFoundError_Message" xml:space="preserve">
-    <value>Будь ласка, перейдіть на сторінку бібліотеки, щоб завантажити нові DLL.</value>
+    <value>Щоб завантажити нові DLL, перейдіть на сторінку «Бібліотека».</value>
   </data>
   <data name="GamePage_NoDllsFoundError_Title" xml:space="preserve">
     <value>DLL не знайдено</value>
@@ -380,7 +380,7 @@
     <value>Помилка додавання гри</value>
   </data>
   <data name="GamesPage_ManuallyAdding_InfoHtml" xml:space="preserve">
-    <value>Ви повинні вибрати каталог &lt;i&gt;гри&lt;/i&gt;, а не каталог &lt;i&gt;ігор&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;Наприклад, якщо у вас є гра за адресою:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame\&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви повинні вибрати каталог &lt;b&gt;MyFavGame&lt;/b&gt;, а не каталог &lt;b&gt;MyGamesFolder&lt;/b&gt;.</value>
+    <value>Виберіть папку &lt;i&gt;гри&lt;/i&gt;, а не папку &lt;i&gt;ігор&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;Наприклад, якщо гру встановлено тут:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame\&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Виберіть папку &lt;b&gt;MyFavGame&lt;/b&gt;, а не &lt;b&gt;MyGamesFolder&lt;/b&gt;.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteMessage" xml:space="preserve">
     <value>DLSS Swapper має автоматично знаходити ігри з ваших встановлених бібліотек ігор. Якщо вашої гри немає у списку, можливо, цьому заважають деякі налаштування. Будь ласка, перевірте:
@@ -400,16 +400,16 @@
     <value>Виберіть папку з грою</value>
   </data>
   <data name="GamesPage_ManuallyAdding_TopLevelDirectoryNotSupported" xml:space="preserve">
-    <value>Додавання каталогу верхнього рівня не підтримується. Будь ласка, додайте кореневий каталог вашої гри.</value>
+    <value>Додавання папки верхнього рівня не підтримується. Додайте кореневу папку гри.</value>
   </data>
   <data name="GamesPage_NewDlls" xml:space="preserve">
     <value>Нові DLL</value>
   </data>
   <data name="GamesPage_NewDlls_CreateNewGitHubIssue" xml:space="preserve">
-    <value>Створіть нову проблему на GitHub</value>
+    <value>Повідомити про проблему на GitHub</value>
   </data>
   <data name="GamesPage_NewDlls_DiscoveredHelpUs" xml:space="preserve">
-    <value>Під час завантаження ваших ігор було виявлено деякі нові DLL, яких немає в маніфесті DLSS Swapper.</value>
+    <value>Під час сканування ігор виявлено нові DLL, яких немає в маніфесті DLSS Swapper.</value>
   </data>
   <data name="GamesPage_NewDlls_GitHubAccountRequired" xml:space="preserve">
     <value>(потрібен обліковий запис GitHub)</value>
@@ -418,10 +418,10 @@
     <value>Якщо кнопка не працює, спробуйте тут,</value>
   </data>
   <data name="GamesPage_NewDlls_StepFourSubmitYourIssue" xml:space="preserve">
-    <value>Крок 4: Надішліть свою проблему</value>
+    <value>Крок 4: Надішліть повідомлення</value>
   </data>
   <data name="GamesPage_NewDlls_StepOneCreateNewIssue" xml:space="preserve">
-    <value>Крок 1: Створіть нову проблему</value>
+    <value>Крок 1: Створіть повідомлення про проблему</value>
   </data>
   <data name="GamesPage_NewDlls_StepThreeCopyBody" xml:space="preserve">
     <value>Крок 3: Скопіюйте текст</value>
@@ -433,7 +433,7 @@
     <value>Дякуємо за допомогу!</value>
   </data>
   <data name="GamesPage_NewDlls_YouDoNotHaveToSubmitDllAutoTrack" xml:space="preserve">
-    <value>Вам не потрібно надсилати DLL-файли. Ми знайдемо їх на основі наданої інформації.</value>
+    <value>Надсилати самі DLL не потрібно: ми знайдемо їх за наданою інформацією.</value>
   </data>
   <data name="GamesPage_NewDllsFound" xml:space="preserve">
     <value>Знайдено нові DLL</value>
@@ -442,7 +442,7 @@
     <value>Перезавантаження гри</value>
   </data>
   <data name="GamesPage_ShowHiddenGamesText" xml:space="preserve">
-    <value>Показати приховані ігри (за замовчуванням вимкнено під час запуску)</value>
+    <value>Показувати приховані ігри (після запуску програми типово вимкнено)</value>
   </data>
   <data name="GamesPage_Title" xml:space="preserve">
     <value>Ігри</value>
@@ -469,7 +469,7 @@
     <value>Закрити</value>
   </data>
   <data name="General_Copy" xml:space="preserve">
-    <value>Скопіювати</value>
+    <value>Копіювати</value>
   </data>
   <data name="General_Delete" xml:space="preserve">
     <value>Видалити</value>
@@ -514,7 +514,7 @@
     <value>Імпорт</value>
   </data>
   <data name="General_Load" xml:space="preserve">
-    <value>Завантажити</value>
+    <value>Відкрити</value>
   </data>
   <data name="General_Loading" xml:space="preserve">
     <value>Завантаження</value>
@@ -577,7 +577,7 @@
     <value>Відкрити папку</value>
   </data>
   <data name="General_OpenLogsDirectory" xml:space="preserve">
-    <value>Відкрити каталог журналів</value>
+    <value>Відкрити папку журналів</value>
   </data>
   <data name="General_Optional" xml:space="preserve">
     <value>(необов'язково)</value>
@@ -589,13 +589,13 @@
     <value>Опублікувати</value>
   </data>
   <data name="General_Refresh" xml:space="preserve">
-    <value>Оновити</value>
+    <value>Оновити список</value>
   </data>
   <data name="General_Reload" xml:space="preserve">
     <value>Перезавантажити</value>
   </data>
   <data name="General_Remove" xml:space="preserve">
-    <value>Видалити</value>
+    <value>Вилучити</value>
   </data>
   <data name="General_ReportIssue" xml:space="preserve">
     <value>Повідомити про проблему</value>
@@ -643,7 +643,7 @@
     <value>Вже завантажено.</value>
   </data>
   <data name="LibraryPage_CouldNotLoadImportedDlls" xml:space="preserve">
-    <value>Не вдалося завантажити імпортовані DLL</value>
+    <value>Не вдалося прочитати імпортовані DLL</value>
   </data>
   <data name="LibraryPage_CouldntDownload" xml:space="preserve">
     <value>Наразі не вдалося завантажити.</value>
@@ -711,15 +711,15 @@
   <data name="LibraryPage_MaliciousDllsInfo" xml:space="preserve">
     <value>Заміна DLL на вашому комп'ютері може бути небезпечною.
 
-Встановлення шкідливої DLL в грі таке ж небезпечне, як і запуск Linking_park_-_nUmB_mp3.exe, який ви щойно завантажили з LimeWire.
+Додати в гру шкідливу DLL так само небезпечно, як запустити Linking_park_-_nUmB_mp3.exe, який ви щойно завантажили з LimeWire.
 
-Імпортуйте DLL лише з джерел, яким ви довіряєте.</value>
+Імпортуйте DLL лише з джерел, яким довіряєте.</value>
   </data>
   <data name="LibraryPage_NoDLLsForExport_Message" xml:space="preserve">
     <value>Не знайдено DLL для експорту.</value>
   </data>
   <data name="LibraryPage_NoDllsToExport" xml:space="preserve">
-    <value>У вас немає DLL-записів для експорту.</value>
+    <value>Немає записів DLL для експорту.</value>
   </data>
   <data name="LibraryPage_NoNewDLLs_Message" xml:space="preserve">
     <value>Немає нових DLL для завантаження.</value>
@@ -737,7 +737,7 @@
     <value>Не вдається видалити запис {0}.</value>
   </data>
   <data name="LibraryPage_UnableToUpdateDllRecord" xml:space="preserve">
-    <value>Не вдається оновити DLL-записи.</value>
+    <value>Не вдається оновити записи DLL.</value>
   </data>
   <data name="LibraryPage_ZipDidNotContainAnyDlls" xml:space="preserve">
     <value>Архів не містив жодних DLL.</value>
@@ -752,7 +752,7 @@
     <value>DLSS Swapper буде закрито</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_GitHubIssues" xml:space="preserve">
-    <value>Проблеми GitHub</value>
+    <value>Повідомити на GitHub</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_Message" xml:space="preserve">
     <value>Нам не вдалося завантажити manifest.json з вашого комп’ютера або з Інтернету.
@@ -763,9 +763,9 @@
     <value>Оновити маніфест</value>
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Message" xml:space="preserve">
-    <value>Хоча заміну версій DLSS не слід вважати шахрайством, деякі античіт-системи можуть бути незадоволені вами, якщо файли у вашому каталозі гри не відповідають тим, з якими розповсюджувалася гра.
+    <value>Хоча заміну версій DLSS не слід вважати шахрайством, деякі античіт-системи можуть поставитися до цього з підозрою, якщо файли в папці гри відрізняються від тих, з якими гру поширювали.
 
-Через це ми рекомендуємо бути обережними в багатокористувацьких іграх.</value>
+Тому радимо бути обережними в багатокористувацьких іграх.</value>
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Title" xml:space="preserve">
     <value>Примітка для багатокористувацьких ігор</value>
@@ -858,7 +858,7 @@
     <value>Перед перенесенням у папку гри DLL перевіряються на довіру до них у Windows шляхом перевірки підпису. Якщо DLL не проходить перевірку підпису, вона не використовуватиметься. Рекомендується вимкнути цю опцію.</value>
   </data>
   <data name="SettingsPage_AppliesOnlyToDllPickerNotLibrary" xml:space="preserve">
-    <value>Це стосується лише засобу вибору DLL, а не сторінки бібліотеки.</value>
+    <value>Це стосується лише засобу вибору DLL, а не сторінки «Бібліотека».</value>
   </data>
   <data name="SettingsPage_BuildCommit" xml:space="preserve">
     <value>Коміт збірки</value>
@@ -960,13 +960,13 @@
     <value>Мережевий тестер</value>
   </data>
   <data name="SettingsPage_OpenTranslationToolbox" xml:space="preserve">
-    <value>Відкрити інструментарій перекладу</value>
+    <value>Відкрити інструменти перекладу</value>
   </data>
   <data name="SettingsPage_PathAlreadyIgnored" xml:space="preserve">
     <value>Шлях {0} вже ігнорується.</value>
   </data>
   <data name="SettingsPage_SettingsAllowUntrusted" xml:space="preserve">
-    <value>Дозволити ненадійні</value>
+    <value>Дозволити недовірені DLL</value>
   </data>
   <data name="SettingsPage_SettingsCheckForUpdates" xml:space="preserve">
     <value>Перевірити наявність оновлень</value>
@@ -1008,10 +1008,10 @@
     <value>Ключ</value>
   </data>
   <data name="TranslationToolboxPage_LoadExistingTranslation" xml:space="preserve">
-    <value>Завантажити існуючий</value>
+    <value>Відкрити наявний</value>
   </data>
   <data name="TranslationToolboxPage_LoadFailedMessage" xml:space="preserve">
-    <value>Не вдалося завантажити переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдалося відкрити переклад. Подробиці — у журналі помилок.</value>
   </data>
   <data name="TranslationToolboxPage_NewTranslation" xml:space="preserve">
     <value>Новий переклад</value>
@@ -1044,7 +1044,7 @@
     <value>Не вдалося зберегти переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
   </data>
   <data name="TranslationToolboxPage_SelectLanguageToLoad" xml:space="preserve">
-    <value>Виберіть мову для завантаження</value>
+    <value>Виберіть мову, яку потрібно відкрити</value>
   </data>
   <data name="TranslationToolboxPage_SourceLanguage" xml:space="preserve">
     <value>Вихідна мова</value>

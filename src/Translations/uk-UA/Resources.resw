@@ -259,14 +259,14 @@
     <value>Інформація про пресет</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_Message" xml:space="preserve">
-    <value>Пресети DLSS містяться у DLSS DLL, що знаходяться в каталозі встановлення вашої гри. Різні DLSS DLL мають різні пресети. Наприклад, пресет K не був представлений до DLSS версії 310.2. Тому, якщо ви використовуєте DLSS версії 3.7 і встановите пресет на K, він не використовуватиме пресет K, а натомість повернеться до будь-якого пресету, який вирішить використовувати гра.
+    <value>Пресети DLSS зберігаються в самих DLSS DLL у папці встановлення гри, тож різні DLSS DLL мають різні пресети. Наприклад, пресет K з'явився лише в DLSS 310.2. Якщо гра використовує DLSS 3.7, а ви виберете пресет K, він не застосується: гра використає той пресет, який вибере сама.
 
-Те саме стосується глобальних пресетів. Якщо ви виберете пресет K, але ваша гра використовує DLSS версії 3.7, ви не використовуватимете пресет K, а натомість гра повернеться до будь-якого його пресету за замовчуванням.
+Те саме стосується глобальних пресетів: якщо вибрано пресет K, а гра використовує DLSS 3.7, пресет K не застосується й гра повернеться до свого типового пресету.
 
 Щоб перевірити, який пресет використовується, увімкніть екранний індикатор DLSS.</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_OnScreenIndicator" xml:space="preserve">
-    <value>Інформація екранного індикатора</value>
+    <value>Інформація про екранний індикатор</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_Title" xml:space="preserve">
     <value>Інформація про пресет DLSS</value>
@@ -371,7 +371,7 @@
     <value>Ви можете перетягнути лише один файл для обкладинки</value>
   </data>
   <data name="GamesPage_ManuallyAdding_AnotherNoteTitle" xml:space="preserve">
-    <value>Ще одна примітка для ігор, доданих вручну</value>
+    <value>Ще одна примітка щодо додавання ігор вручну</value>
   </data>
   <data name="GamesPage_ManuallyAdding_CouldntAddError" xml:space="preserve">
     <value>Виникла проблема, через яку наразі не вдалося додати вашу гру. Будь ласка, повідомте про це.</value>
@@ -383,15 +383,15 @@
     <value>Виберіть папку &lt;i&gt;гри&lt;/i&gt;, а не папку &lt;i&gt;ігор&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;Наприклад, якщо гру встановлено тут:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame\&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Виберіть папку &lt;b&gt;MyFavGame&lt;/b&gt;, а не &lt;b&gt;MyGamesFolder&lt;/b&gt;.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteMessage" xml:space="preserve">
-    <value>DLSS Swapper має автоматично знаходити ігри з ваших встановлених бібліотек ігор. Якщо вашої гри немає у списку, можливо, цьому заважають деякі налаштування. Будь ласка, перевірте:
+    <value>DLSS Swapper має автоматично знаходити ігри у встановлених бібліотеках ігор. Якщо вашої гри немає у списку, можливо, цьому заважають деякі налаштування. Перевірте:
 
-- Фільтр списку ігор не встановлено на "Приховати ігри без елементів, які можна замінити"
-- У налаштуваннях увімкнено певну бібліотеку ігор
+- у фільтрі списку ігор не ввімкнено «Приховувати ігри без елементів для заміни»;
+- у налаштуваннях увімкнено потрібну бібліотеку ігор.
 
-Якщо ви перевірили ці пункти, а ваша гра все ще не відображається, можливо, це помилка. Ми були б вдячні, якби ви повідомили про проблему в нашому репозиторії GitHub, щоб ми могли виправити її та покращити виявлення ваших ігор у майбутньому.</value>
+Якщо все це перевірено, а гра досі не з'являється, можливо, це помилка. Ми будемо вдячні, якщо ви повідомите про проблему в нашому репозиторії на GitHub: так ми зможемо її виправити й надалі краще знаходити ваші ігри.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteTitle" xml:space="preserve">
-    <value>Примітка для ігор, доданих вручну</value>
+    <value>Примітка щодо додавання ігор вручну</value>
   </data>
   <data name="GamesPage_ManuallyAdding_PathExistsTemplate" xml:space="preserve">
     <value>Шлях встановлення "{0}" вже існує та не може бути доданий знову.</value>
@@ -688,7 +688,7 @@
     <value>Завантаження розпочато</value>
   </data>
   <data name="LibraryPage_ExportedDLLs" xml:space="preserve">
-    <value>Експортовані DLL:</value>
+    <value>Експортовано DLL: </value>
   </data>
   <data name="LibraryPage_ExportedDLLsCount_Message" xml:space="preserve">
     <value>Експортовано {0} DLL.</value>
@@ -728,7 +728,7 @@
     <value>Немає нових DLL</value>
   </data>
   <data name="LibraryPage_ProcessedDlls" xml:space="preserve">
-    <value>Оброблені DLL:</value>
+    <value>Оброблено DLL: </value>
   </data>
   <data name="LibraryPage_Title" xml:space="preserve">
     <value>Бібліотека</value>
@@ -789,7 +789,7 @@
     <value>Створити звіт про помилку</value>
   </data>
   <data name="NetworkTesterPage_CustomUserAgentTest" xml:space="preserve">
-    <value>Тест користувацького агента</value>
+    <value>Тест власного агента користувача</value>
   </data>
   <data name="NetworkTesterPage_DiagnosticsTest10Title" xml:space="preserve">
     <value>Завантаження DLSS Swapper DLL у DLSS Swapper за допомогою власного агента користувача</value>
@@ -813,7 +813,7 @@
     <value>Завантаження обкладинки гри зі Steam</value>
   </data>
   <data name="NetworkTesterPage_DiagnosticsTest6Title" xml:space="preserve">
-    <value>Завантаження обкладинки гри з Epic Game Store</value>
+    <value>Завантаження обкладинки гри з Epic Games Store</value>
   </data>
   <data name="NetworkTesterPage_DiagnosticsTest7Title" xml:space="preserve">
     <value>Завантаження обкладинки гри з файлового сервера DLSS Swapper</value>
@@ -855,7 +855,7 @@
     <value>SDK іноді випускає налагоджувальні DLL, які дозволяють відображати додаткову інформацію на екрані.</value>
   </data>
   <data name="SettingsPage_AllowUntrustedInfo" xml:space="preserve">
-    <value>Перед перенесенням у папку гри DLL перевіряються на довіру до них у Windows шляхом перевірки підпису. Якщо DLL не проходить перевірку підпису, вона не використовуватиметься. Рекомендується вимкнути цю опцію.</value>
+    <value>Перед заміною DLL у папці гри DLSS Swapper перевіряє її цифровий підпис, щоб з'ясувати, чи довіряє їй Windows. DLL, яка не пройшла перевірку, не використовується. Радимо залишити цей параметр вимкненим.</value>
   </data>
   <data name="SettingsPage_AppliesOnlyToDllPickerNotLibrary" xml:space="preserve">
     <value>Це стосується лише засобу вибору DLL, а не сторінки «Бібліотека».</value>
@@ -888,7 +888,7 @@
     <value>Увімкнено для всіх DLSS DLL</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_IndicatorEnabledForDebugDlssDllOnly" xml:space="preserve">
-    <value>Увімкнено для налагоджувальних DLSS DLL</value>
+    <value>Увімкнено лише для налагоджувальних DLSS DLL</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_ShowOnScreenIndicator" xml:space="preserve">
     <value>Показати екранний індикатор</value>
@@ -900,7 +900,7 @@
     <value>Параметри DLSS</value>
   </data>
   <data name="SettingsPage_DLSSOptions_GlobalPreset" xml:space="preserve">
-    <value>Глобальний пресет</value>
+    <value>Глобальний пресет Super Resolution</value>
   </data>
   <data name="SettingsPage_GameLibraries" xml:space="preserve">
     <value>Бібліотеки ігор</value>
@@ -912,7 +912,7 @@
     <value>Залишити відгук</value>
   </data>
   <data name="SettingsPage_GiveFeedbackInfo" xml:space="preserve">
-    <value>Ви можете запропонувати функцію або повідомити про проблему DLSS Swapper</value>
+    <value>Запропонувати функцію або повідомити про проблему можна тут:</value>
   </data>
   <data name="SettingsPage_IgnoredPaths" xml:space="preserve">
     <value>Ігноровані шляхи</value>
@@ -993,10 +993,10 @@
     <value>Усунення несправностей</value>
   </data>
   <data name="SettingsPage_YourCurrentLogFile" xml:space="preserve">
-    <value>Ваш поточний файл журналу</value>
+    <value>Поточний файл журналу: </value>
   </data>
   <data name="TranslationToolboxPage_AdminError" xml:space="preserve">
-    <value>Ви не можете використовувати інструмент перекладу, поки він працює від імені адміністратора. Будь ласка, перезапустіть програму.</value>
+    <value>Інструменти перекладу недоступні, коли програму запущено від імені адміністратора. Перезапустіть програму.</value>
   </data>
   <data name="TranslationToolboxPage_Comment" xml:space="preserve">
     <value>Коментар</value>

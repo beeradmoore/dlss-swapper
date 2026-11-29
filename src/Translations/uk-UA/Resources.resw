@@ -142,7 +142,7 @@
     <value>DLL невідомого типу</value>
   </data>
   <data name="DllManager_UntrustedDll" xml:space="preserve">
-    <value>Ця DLL не є довіреною в Windows.</value>
+    <value>Windows не довіряє цій DLL.</value>
   </data>
   <data name="DllRecord_CouldNotDownloadAssetTypeTemplate" xml:space="preserve">
     <value>Не вдалося завантажити {0} DLL. Спробуйте пізніше або перегляньте журнали, щоб дізнатися причину.</value>
@@ -154,7 +154,7 @@
     <value>Імпортовано</value>
   </data>
   <data name="DllRecord_RequiresDownload" xml:space="preserve">
-    <value>Необхідне завантаження</value>
+    <value>Потрібно завантажити</value>
   </data>
   <data name="DllZipInvalidNoDllFound" xml:space="preserve">
     <value>Архів DLL пошкоджено (DLL не знайдено).</value>
@@ -253,7 +253,7 @@
     <value>Початок завантаження</value>
   </data>
   <data name="GamePage_DllPicker_WaitToDownloadBeforeSwapping" xml:space="preserve">
-    <value>Будь ласка, зачекайте завершення завантаження, перш ніж виконувати заміну.</value>
+    <value>Зачекайте, доки завершиться завантаження, перш ніж замінювати DLL.</value>
   </data>
   <data name="GamePage_DLSSPresetInfo" xml:space="preserve">
     <value>Інформація про пресет</value>
@@ -284,7 +284,7 @@
     <value>Шлях встановлення</value>
   </data>
   <data name="GamePage_InvalidFileTypeTemplate" xml:space="preserve">
-    <value>"{0}" є недійсним типом файлу</value>
+    <value>Тип файлу "{0}" не підтримується</value>
   </data>
   <data name="GamePage_Launch" xml:space="preserve">
     <value>Запустити</value>
@@ -296,7 +296,7 @@
     <value>Справді вилучити «{0}» з DLSS Swapper? Уже замінені файли DLSS залишаться без змін.</value>
   </data>
   <data name="GamePage_MultipleDllFound_Notice" xml:space="preserve">
-    <value>Нижче показано кілька знайдених DLL. Ви все ще зможете замінювати та відновлювати DLL як завжди, оскільки ми виконуватимемо ці дії з усіма DLL одночасно. Однак, оскільки ми не знаємо, яка з цих DLL використовується грою, показана версія першої виявленої DLL.</value>
+    <value>Нижче наведено всі знайдені DLL. Замінювати й відновлювати їх можна як зазвичай: ці дії застосовуються до всіх DLL одночасно. Проте невідомо, яку з них використовує гра, тому показано версію першої виявленої DLL.</value>
   </data>
   <data name="GamePage_MultipleDllsFound" xml:space="preserve">
     <value>Знайдено кілька DLL</value>
@@ -317,16 +317,16 @@
     <value>Ця гра не готова до запуску.</value>
   </data>
   <data name="GamePage_NVAPIError_Admin_Message" xml:space="preserve">
-    <value>NVAPI зіткнувся з помилкою. Докладніша інформація записана до журналу помилок.</value>
+    <value>Сталася помилка NVAPI. Подробиці записано в журнал помилок.</value>
   </data>
   <data name="GamePage_NVAPIError_Message" xml:space="preserve">
-    <value>NVAPI зіткнувся з помилкою. Запуск програми від імені адміністратора може вирішити проблему. Докладніша інформація записана до журналу помилок.</value>
+    <value>Сталася помилка NVAPI. Можливо, допоможе запуск програми від імені адміністратора. Подробиці записано в журнал помилок.</value>
   </data>
   <data name="GamePage_NVAPIError_Title" xml:space="preserve">
     <value>Помилка NVAPI</value>
   </data>
   <data name="GamePage_NVAPIError_Tooltip" xml:space="preserve">
-    <value>NVAPI зіткнувся з помилкою. Натисніть для отримання додаткової інформації.</value>
+    <value>Сталася помилка NVAPI. Натисніть, щоб дізнатися більше.</value>
   </data>
   <data name="GamePage_OpenDllLocation" xml:space="preserve">
     <value>Відкрити розташування DLL</value>
@@ -335,7 +335,7 @@
     <value>Оригінальна DLL</value>
   </data>
   <data name="GamePage_ProcessingPleaseWaitTemplate" xml:space="preserve">
-    <value>{0} все ще обробляється. Будь ласка, зачекайте, поки завантаження завершиться, перш ніж відкривати.</value>
+    <value>{0} ще обробляється. Зачекайте, доки завершиться завантаження, і тоді відкрийте гру.</value>
   </data>
   <data name="GamePage_ResetAll" xml:space="preserve">
     <value>Скинути все</value>
@@ -350,10 +350,10 @@
     <value>Змінна storageFile має значення null</value>
   </data>
   <data name="GamePage_UnableToChangePreset" xml:space="preserve">
-    <value>Не вдалося змінити пресет. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдається змінити пресет. Подробиці — у журналі помилок.</value>
   </data>
   <data name="GamePage_YouMayOnlyDragOneFileCover" xml:space="preserve">
-    <value>Можна перетягнути лише один файл для обкладинки</value>
+    <value>Для обкладинки можна перетягнути лише один файл</value>
   </data>
   <data name="GamesPage_AddGame" xml:space="preserve">
     <value>Додати гру</value>
@@ -368,7 +368,7 @@
     <value>Приховати ігри без елементів, які можна замінити</value>
   </data>
   <data name="GamesPage_ManuallyAdding_AddCoverErrorSingleFile" xml:space="preserve">
-    <value>Ви можете перетягнути лише один файл для обкладинки</value>
+    <value>Для обкладинки можна перетягнути лише один файл</value>
   </data>
   <data name="GamesPage_ManuallyAdding_AnotherNoteTitle" xml:space="preserve">
     <value>Ще одна примітка щодо додавання ігор вручну</value>
@@ -394,7 +394,7 @@
     <value>Примітка щодо додавання ігор вручну</value>
   </data>
   <data name="GamesPage_ManuallyAdding_PathExistsTemplate" xml:space="preserve">
-    <value>Шлях встановлення "{0}" вже існує та не може бути доданий знову.</value>
+    <value>Шлях встановлення "{0}" уже додано, повторно додати його не можна.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_SelectGameFolder" xml:space="preserve">
     <value>Виберіть папку з грою</value>
@@ -610,7 +610,7 @@
     <value>Вибачте</value>
   </data>
   <data name="General_Success" xml:space="preserve">
-    <value>Успіх</value>
+    <value>Успішно</value>
   </data>
   <data name="General_Swap" xml:space="preserve">
     <value>Замінити</value>
@@ -682,7 +682,7 @@
     <value>Завантажити останню версію</value>
   </data>
   <data name="LibraryPage_DownloadsStarted_Message" xml:space="preserve">
-    <value>Розпочато {0} нових завантажень.</value>
+    <value>Розпочато нових завантажень: {0}.</value>
   </data>
   <data name="LibraryPage_DownloadsStarted_Title" xml:space="preserve">
     <value>Завантаження розпочато</value>
@@ -703,7 +703,7 @@
     <value>Завершено</value>
   </data>
   <data name="LibraryPage_ImportedAsExistingRecord" xml:space="preserve">
-    <value>Імпортовано як існуючий запис DLL.</value>
+    <value>Імпортовано як наявний запис DLL.</value>
   </data>
   <data name="LibraryPage_Importing" xml:space="preserve">
     <value>Імпорт</value>
@@ -755,9 +755,9 @@
     <value>Повідомити на GitHub</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_Message" xml:space="preserve">
-    <value>Нам не вдалося завантажити manifest.json з вашого комп’ютера або з Інтернету.
+    <value>Не вдалося завантажити manifest.json ні з вашого комп'ютера, ні з Інтернету.
 
-Якщо це повторюється, будь ласка, повідомте про це в нашому трекері проблем на GitHub.</value>
+Якщо це повторюватиметься, будь ласка, повідомте про проблему на GitHub.</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_UpdateManifest" xml:space="preserve">
     <value>Оновити маніфест</value>
@@ -768,7 +768,7 @@
 Тому радимо бути обережними в багатокористувацьких іграх.</value>
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Title" xml:space="preserve">
-    <value>Примітка для багатокористувацьких ігор</value>
+    <value>Примітка щодо багатокористувацьких ігор</value>
   </data>
   <data name="NetworkTesterPage_BrowserTesterStillDoesNotWork" xml:space="preserve">
     <value>Все ще не працює</value>
@@ -828,7 +828,7 @@
     <value>Відкрити у браузері</value>
   </data>
   <data name="NetworkTesterPage_OpenInBrowserInfo" xml:space="preserve">
-    <value>Натисніть кнопку «Відкрити у браузері» або скопіюйте та вставте наступне посилання у ваш браузер. Чи завантажується файл у вашому браузері?</value>
+    <value>Натисніть кнопку «Відкрити у браузері» або скопіюйте посилання нижче й вставте його в браузер. Чи почалося завантаження файлу?</value>
   </data>
   <data name="NetworkTesterPage_Results" xml:space="preserve">
     <value>Результати</value>
@@ -870,7 +870,7 @@
     <value>Не вдалося відкрити файл журналу безпосередньо з DLSS Swapper. Спробуйте відкрити його вручну.</value>
   </data>
   <data name="SettingsPage_DeleteIgnoredPathMessage" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити ігнорований шлях {0}?</value>
+    <value>Справді видалити ігнорований шлях {0}?</value>
   </data>
   <data name="SettingsPage_DeleteIgnoredPathTitle" xml:space="preserve">
     <value>Видалити ігнорований шлях</value>
@@ -1026,7 +1026,7 @@
     <value>Недійсний файл перекладу DLSS Swapper.</value>
   </data>
   <data name="TranslationToolboxPage_PublishFailedMessage" xml:space="preserve">
-    <value>Не вдалося опублікувати переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдалося опублікувати переклад. Подробиці — у журналі помилок.</value>
   </data>
   <data name="TranslationToolboxPage_ReloadApp" xml:space="preserve">
     <value>Перезавантажити програму</value>
@@ -1035,13 +1035,13 @@
     <value>Скинути та продовжити</value>
   </data>
   <data name="TranslationToolboxPage_ResetProgressMessage" xml:space="preserve">
-    <value>Це скине ваш поточний прогрес перекладу. Ви впевнені, що хочете продовжити?</value>
+    <value>Поточний прогрес перекладу буде скинуто. Продовжити?</value>
   </data>
   <data name="TranslationToolboxPage_ResetProgressTitle" xml:space="preserve">
     <value>Скинути прогрес і продовжити?</value>
   </data>
   <data name="TranslationToolboxPage_SaveFailedMessage" xml:space="preserve">
-    <value>Не вдалося зберегти переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдалося зберегти переклад. Подробиці — у журналі помилок.</value>
   </data>
   <data name="TranslationToolboxPage_SelectLanguageToLoad" xml:space="preserve">
     <value>Виберіть мову, яку потрібно відкрити</value>
@@ -1056,7 +1056,7 @@
     <value>Посібник з перекладу</value>
   </data>
   <data name="TranslationToolboxPage_TranslationGuideMessage" xml:space="preserve">
-    <value>Ваш переклад створено. Будь ласка, ознайомтеся з посібником з перекладу DLSS Swapper, щоб дізнатися, що робити далі з {0}.</value>
+    <value>Переклад створено. Що робити далі з файлом {0}, читайте в посібнику з перекладу DLSS Swapper.</value>
   </data>
   <data name="TranslationToolboxPage_TranslationProgress" xml:space="preserve">
     <value>Прогрес перекладу</value>

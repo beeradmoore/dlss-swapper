@@ -365,7 +365,7 @@
     <value>Групування</value>
   </data>
   <data name="GamesPage_HideGamesWithNoSwappableItems" xml:space="preserve">
-    <value>Приховати ігри без елементів, які можна замінити</value>
+    <value>Приховувати ігри без елементів для заміни</value>
   </data>
   <data name="GamesPage_ManuallyAdding_AddCoverErrorSingleFile" xml:space="preserve">
     <value>Для обкладинки можна перетягнути лише один файл</value>
@@ -490,7 +490,7 @@
     <value>Повідомлення про помилку</value>
   </data>
   <data name="General_Export" xml:space="preserve">
-    <value>Експорт</value>
+    <value>Експортувати</value>
   </data>
   <data name="General_ExportAll" xml:space="preserve">
     <value>Експортувати все</value>
@@ -511,7 +511,7 @@
     <value>Приховано</value>
   </data>
   <data name="General_Import" xml:space="preserve">
-    <value>Імпорт</value>
+    <value>Імпортувати</value>
   </data>
   <data name="General_Load" xml:space="preserve">
     <value>Відкрити</value>
@@ -891,7 +891,7 @@
     <value>Увімкнено лише для налагоджувальних DLSS DLL</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_ShowOnScreenIndicator" xml:space="preserve">
-    <value>Показати екранний індикатор</value>
+    <value>Показувати екранний індикатор</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_VerboseLogging" xml:space="preserve">
     <value>Детальне ведення журналу</value>

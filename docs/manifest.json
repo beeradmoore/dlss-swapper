@@ -16790,5 +16790,7 @@
         }
       }
     ]
-  }
+  },
+  "manifest_signature_ecdsa": "YS0X4g78PlXRsef6XTjCufKYSAvWaM/p4CzcCXtBi7wn4HiYZTsMO6ahBPEyAOJZvGa\u002BvCfwGfp2BLpXZiDaaQ==",
+  "manifest_signature_ecdsa_date": "2026-12-05T23:06:31.7650478Z"
 }

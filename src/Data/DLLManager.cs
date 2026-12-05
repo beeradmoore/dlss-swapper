@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Diagnostics;
+using System.Globalization;
 using System.IO;
 using System.IO.Compression;
 using System.Linq;
@@ -40,12 +41,70 @@ internal class DLLManager
     {
         // Try load the manifest.
         var manifestFile = Storage.GetManifestPath();
+        var manifestSigner = new ManifestSigner();
+
         if (File.Exists(manifestFile))
         {
+
             try
             {
+                // Copy static manifest to manifest file if the following is true:
+                // - the assembly build date is newer than the date the manifest was last modified
+                // - the hashes are not the same
+                // Release builds always have the latest manifest. 
+                var buildDateString = Assembly.GetExecutingAssembly().GetCustomAttributes<AssemblyMetadataAttribute>().FirstOrDefault(a => a.Key == "BuildDate")?.Value;
+                if (DateTimeOffset.TryParse(buildDateString, CultureInfo.InvariantCulture, out var buildDate))
+                {
+                    var manifestFileInfo = new FileInfo(manifestFile);
+                    var universalTimes = buildDate.ToUniversalTime();
+
+                    if (buildDate.ToUniversalTime() > manifestFileInfo.LastWriteTimeUtc)
+                    {
+                        using (var staticManifestStream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DLSS_Swapper.Assets.static_manifest.json"))
+                        {
+                            if (staticManifestStream is not null)
+                            {
+                                var staticManifestHash = staticManifestStream.GetSha256Hash();
+                                var manifestHash = string.Empty;
+                                using (var fileStream = File.OpenRead(manifestFile))
+                                {
+                                    manifestHash = fileStream.GetSha256Hash();
+                                }
+
+                                // If the hashes don't match copy the file over.
+                                if (string.IsNullOrEmpty(manifestHash) == false && staticManifestHash != manifestHash)
+                                {
+                                    staticManifestStream.Position = 0;
+
+                                    using (var fileStream = File.Create(manifestFile))
+                                    {
+                                        await staticManifestStream.CopyToAsync(fileStream);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception err)
+            {
+                Logger.Error(err);
+            }
+
+            try
+            {
+                
+
                 using (var stream = File.OpenRead(manifestFile))
                 {
+                    var isValid = await manifestSigner.ValidateManifestSignatureAsync(stream);
+                    if (isValid == false)
+                    {
+                        throw new Exception($"Manifest signature invalid. Manifest at {manifestFile} may be tampered with.");
+                    }
+
+                    stream.Position = 0;
+
                     var manifest = await JsonSerializer.DeserializeAsync(stream, SourceGenerationContext.Default.Manifest).ConfigureAwait(false);
                     if (manifest is not null)
                     {
@@ -69,6 +128,14 @@ internal class DLLManager
                 {
                     if (staticManifestStream is not null)
                     {
+                        var isValid = await manifestSigner.ValidateManifestSignatureAsync(staticManifestStream);
+                        if (isValid == false)
+                        {
+                            throw new Exception($"Manifest signature invalid. Manifest at static_manifest.json may be tampered with.");
+                        }
+
+                        staticManifestStream.Position = 0;
+
                         var manifest = await JsonSerializer.DeserializeAsync(staticManifestStream, SourceGenerationContext.Default.Manifest).ConfigureAwait(false);
                         if (manifest is not null)
                         {
@@ -103,6 +170,8 @@ internal class DLLManager
                     var importedManifest = await JsonSerializer.DeserializeAsync(stream, SourceGenerationContext.Default.Manifest).ConfigureAwait(false);
                     if (importedManifest is not null)
                     {
+                        // We do not verify signature on imported manifest, signture is moreso to ensure download
+                        // links are not tampered with.
                         ImportedManifest = importedManifest;
                     }
                 }
@@ -152,7 +221,8 @@ internal class DLLManager
                 // TODO: Check how quickly this takes to timeout if there is no internet connection. Consider
                 // adding a "fast UpdateManifest" which will quit early if we were unable to load in 10sec
                 // which would then fall back to loading local.
-                var fileDownloader = new FileDownloader("https://beeradmoore.github.io/dlss-swapper/manifest.json", 0);
+                var manifestUrl = "https://beeradmoore.github.io/dlss-swapper/manifest.json";
+                var fileDownloader = new FileDownloader(manifestUrl, 0);
                 await fileDownloader.DownloadFileToStreamAsync(memoryStream);
 
                 memoryStream.Position = 0;
@@ -166,6 +236,13 @@ internal class DLLManager
                 }
 
                 memoryStream.Position = 0;
+
+                var manifestSigner = new ManifestSigner();
+                var isValid = await manifestSigner.ValidateManifestSignatureAsync(memoryStream);
+                if (isValid == false)
+                {
+                    throw new Exception($"Manifest signature invalid. Manifest at {manifestUrl} may be tampered with.");
+                }
 
                 var manifest = await JsonSerializer.DeserializeAsync(memoryStream, SourceGenerationContext.Default.Manifest);
                 if (manifest is null)
@@ -794,6 +871,7 @@ internal class DLLManager
     /// first: UpdateDllAsync overwrites every matching asset with the same dll, so
     /// games mixing generations must be skipped.
     /// </summary>
+    /// 
     internal static (bool Compatible, string ReasonKey) GetBatchCompatibility(Game game, DLLRecord dllRecord)
     {
         var existingAssets = game.GameAssets.Where(x => x.AssetType == dllRecord.AssetType).ToList();

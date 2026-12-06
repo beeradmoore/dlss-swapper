@@ -168,9 +168,29 @@ internal class UbisoftConnectLibrary : IGameLibrary
                     continue;
                 }
 
+                // Use folder name as game name, but then try load it from uplay_install.state.
                 var directoryInfo = new DirectoryInfo(installPath);
                 var gameTitle = directoryInfo.Name;
-                
+
+                var uplayInstallStateFile = Path.Combine(installPath, "uplay_install.state");
+                if (File.Exists(uplayInstallStateFile))
+                {
+                    try
+                    {
+                        using (var fileStream = File.OpenRead(uplayInstallStateFile))
+                        {
+                            var uplayInstallState = Uplay.DownloadInstallState.DownloadInstallState.Parser.ParseFrom(fileStream);
+                            if (string.IsNullOrWhiteSpace(uplayInstallState.GameName) == false)
+                            {
+                                gameTitle = uplayInstallState.GameName;
+                            }
+                        }
+                    }
+                    catch (Exception err)
+                    {
+                        Logger.Error(err, $"Could not open {uplayInstallStateFile}: {0}");
+                    }
+                }
 
                 // These are UI-bound properties. The File.ReadAllBytesAsync().ConfigureAwait(false) earlier
                 // has already taken us off the UI thread, so these must be marshalled explicitly or WinUI
@@ -257,8 +277,8 @@ internal class UbisoftConnectLibrary : IGameLibrary
                                 }
                                 */
 
-            // This can be expected. If there is no installer item there is no game to install.
-            if (ubisoftConnectConfigurationItem.Root.Installer is null)
+                                // This can be expected. If there is no installer item there is no game to install.
+                                if (ubisoftConnectConfigurationItem.Root.Installer is null)
                                 {
                                     continue;
                                 }

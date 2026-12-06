@@ -409,6 +409,7 @@
     <PackageReference Include="sqlite-net-e" Version="1.11.285" />
     <PackageReference Include="System.Drawing.Common" Version="10.0.13" />
     <PackageReference Include="System.Management" Version="10.0.13" />
+    <PackageReference Include="Uplay-Protobufs" Version="175.0.13393" />
     <PackageReference Include="ValveKeyValue" Version="0.72.0.534" />
     <PackageReference Include="WinUI.TableView" Version="1.4.1" />
     <PackageReference Include="YamlDotNet" Version="18.1.0" />

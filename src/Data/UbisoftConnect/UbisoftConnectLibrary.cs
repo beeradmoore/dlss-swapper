@@ -199,6 +199,7 @@ internal class UbisoftConnectLibrary : IGameLibrary
                 {
                     activeGame.Title = gameTitle;
                     activeGame.InstallPath = installPath;
+                    // TODO: Unfortuantly we can not fetch the cover for Ubisoft games after the configuration files swapped to this new format.
                     //activeGame.RemoteHeaderImage = ???;
 
                     return Task.CompletedTask;

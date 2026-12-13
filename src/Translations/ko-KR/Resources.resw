@@ -378,19 +378,19 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>{0} → {1}</value>
   </data>
   <data name="GamesPage_Batch_DownloadFailedTemplate" xml:space="preserve">
-    <value>{0}을(를) 다운로드할 수 없습니다. 변경된 게임은 없습니다.</value>
+    <value>{0} 다운로드 실패. 변경된 게임이 없습니다.</value>
   </data>
   <data name="GamesPage_Batch_DownloadingTemplate" xml:space="preserve">
     <value>{0} 다운로드 중…</value>
   </data>
   <data name="GamesPage_Batch_Error_Generic" xml:space="preserve">
-    <value>실패 (일부만 적용되었을 수 있으니 이 게임을 확인하세요)</value>
+    <value>실패 (일부만 바뀌었을 수 있으니 이 게임의 DLL을 확인해 주세요)</value>
   </data>
   <data name="GamesPage_Batch_Error_OrphanBackup" xml:space="preserve">
     <value>백업 DLL에 호환되는 게임 파일이 없습니다 (게임 파일을 직접 복구해 주세요)</value>
   </data>
   <data name="GamesPage_Batch_Error_PossiblyPartialTemplate" xml:space="preserve">
-    <value>{0} (일부만 적용되었을 수 있으니 이 게임을 확인하세요)</value>
+    <value>{0} (일부만 바뀌었을 수 있으니 이 게임의 DLL을 확인해 주세요)</value>
   </data>
   <data name="GamesPage_Batch_Group_DLSS" xml:space="preserve">
     <value>DLSS</value>

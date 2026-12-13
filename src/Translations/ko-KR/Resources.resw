@@ -262,7 +262,7 @@
   <data name="GamePage_DLSSPresetInfo_Message" xml:space="preserve">
     <value>DLSS 프리셋은 게임 설치 디렉토리에 포함된 DLSS DLL 파일 내에 들어있습니다.
 DLL 버전마다 지원하는 프리셋이 다릅니다.
-예를 들어, 프리셋 K는 DLSS v3.10.2부터 도입되었습니다.
+예를 들어, 프리셋 K는 DLSS v310.2부터 도입되었습니다.
 따라서 v3.7 DLL을 사용하면서 프리셋을 K로 설정하면 작동하지 않으며,
 대신 게임이 기본으로 지정한 프리셋이 사용됩니다.
 글로벌 프리셋도 마찬가지입니다.
@@ -495,11 +495,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>게임 추가 오류</value>
   </data>
   <data name="GamesPage_ManuallyAdding_InfoHtml" xml:space="preserve">
-    <value>&lt;i&gt;games&lt;/i&gt; 디렉토리가 아닌 해당 &lt;i&gt;game&lt;/i&gt; 디렉토리를 선택해야 합니다.
-예를 들어, 게임이 다음 경로에 있다면:
-&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame&lt;/b&gt;
-
-&lt;b&gt;MyGamesFolder&lt;/b&gt; 디렉토리가 아닌 &lt;b&gt;MyFavGame&lt;/b&gt; 디렉토리를 선택해야 합니다.</value>
+    <value>&lt;i&gt;games&lt;/i&gt; 디렉토리가 아닌 해당 &lt;i&gt;game&lt;/i&gt; 디렉토리를 선택해야 합니다.&lt;br/&gt;&lt;br/&gt;예를 들어, 게임이 다음 경로에 있다면:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;MyGamesFolder&lt;/b&gt; 디렉토리가 아닌 &lt;b&gt;MyFavGame&lt;/b&gt; 디렉토리를 선택해야 합니다.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteMessage" xml:space="preserve">
     <value>DLSS Swapper는 설치된 게임 라이브러리에서 자동으로 게임을 찾아야 합니다.
@@ -880,7 +876,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>NVIDIA 서버에서 가져오기를 할 수 없습니다. 나중에 다시 시도하거나 DLSS Swapper 업데이트를 확인해 주세요.</value>
   </data>
   <data name="LibraryPage_ExportedDLLs" xml:space="preserve">
-    <value>내보낸 DLL:</value>
+    <value>내보낸 DLL: </value>
   </data>
   <data name="LibraryPage_ExportedDLLsCount_Message" xml:space="preserve">
     <value>{0}개의 DLL을 내보냈습니다.</value>
@@ -926,9 +922,9 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
 
 출처가 불분명한 악성 DLL을 게임에 넣는 것은 어디서 받았는지도 모를
 '스타크래프트 립버전 1.16.1.exe'를 아무 의심 없이 실행하는 것만큼이나 위험합니다.
-당신의 컴퓨터가 채굴, DDOS 좀비 PC, 개인정보 탈취가 발생 할 수 있습니다.
+당신의 컴퓨터가 채굴, DDOS 좀비 PC, 개인정보 탈취가 발생할 수 있습니다.
 
-반드시 신뢰할 수 있는 소스의 DLL만 가져오십시오</value>
+반드시 신뢰할 수 있는 소스의 DLL만 가져오십시오.</value>
   </data>
   <data name="LibraryPage_NoDLLsForExport_Message" xml:space="preserve">
     <value>내보낼 DLL을 찾을 수 없습니다.</value>
@@ -943,7 +939,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>새로운 DLL 없음</value>
   </data>
   <data name="LibraryPage_ProcessedDlls" xml:space="preserve">
-    <value>처리된 DLL:</value>
+    <value>처리된 DLL: </value>
   </data>
   <data name="LibraryPage_ProgressPercent" xml:space="preserve">
     <value>진행률: </value>
@@ -1153,7 +1149,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>DLSS 옵션</value>
   </data>
   <data name="SettingsPage_DLSSOptions_GlobalPreset" xml:space="preserve">
-    <value>글로벌 프리셋</value>
+    <value>글로벌 Super Resolution 프리셋</value>
   </data>
   <data name="SettingsPage_GameLibraries" xml:space="preserve">
     <value>게임 라이브러리</value>
@@ -1252,7 +1248,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>문제 해결</value>
   </data>
   <data name="SettingsPage_YourCurrentLogFile" xml:space="preserve">
-    <value>현재 로그 파일 위치:</value>
+    <value>현재 로그 파일 위치: </value>
   </data>
   <data name="TranslationToolboxPage_AdminError" xml:space="preserve">
     <value>앱이 관리자 권한으로 실행 중일 때는 번역 툴을 사용할 수 없습니다. 앱을 다시 시작해 주세요.</value>

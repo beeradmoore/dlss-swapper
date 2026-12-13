@@ -264,7 +264,7 @@
 DLL 버전마다 지원하는 프리셋이 다릅니다.
 예를 들어, 프리셋 K는 DLSS v310.2부터 도입되었습니다.
 따라서 v3.7 DLL을 사용하면서 프리셋을 K로 설정하면 작동하지 않으며,
-대신 게임이 기본으로 지정한 프리셋이 사용됩니다.
+대신 게임의 기본 지정 프리셋이 사용됩니다.
 글로벌 프리셋도 마찬가지입니다.
 프리셋 K를 선택했더라도 게임이 사용하는 DLSS 버전이 v3.7이라면 프리셋 K는 무시되고 게임의 기본값으로 대체됩니다.
 현재 어떤 프리셋이 사용 중인지 확인하려면 'DLSS 온스크린 인디케이터(On-screen indicator)'를 활성화하세요.</value>
@@ -387,7 +387,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>실패 (일부만 적용되었을 수 있으니 이 게임을 확인하세요)</value>
   </data>
   <data name="GamesPage_Batch_Error_OrphanBackup" xml:space="preserve">
-    <value>백업 DLL에 해당하는 게임 파일이 없습니다 (게임 파일을 직접 복구하세요)</value>
+    <value>백업 DLL에 호환되는 게임 파일이 없습니다 (게임 파일을 직접 복구해 주세요)</value>
   </data>
   <data name="GamesPage_Batch_Error_PossiblyPartialTemplate" xml:space="preserve">
     <value>{0} (일부만 적용되었을 수 있으니 이 게임을 확인하세요)</value>
@@ -567,7 +567,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>{0}개 선택됨</value>
   </data>
   <data name="GamesPage_SelectionMode_SelectAll" xml:space="preserve">
-    <value>모두 선택</value>
+    <value>전체 선택</value>
   </data>
   <data name="GamesPage_SelectionMode_SelectDlls" xml:space="preserve">
     <value>DLL 선택</value>

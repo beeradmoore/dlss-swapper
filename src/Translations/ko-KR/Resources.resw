@@ -365,6 +365,114 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="GamesPage_AddGame" xml:space="preserve">
     <value>게임 추가</value>
   </data>
+  <data name="GamesPage_Batch_ApplyingTemplate" xml:space="preserve">
+    <value>적용 중… ({0}/{1})</value>
+  </data>
+  <data name="GamesPage_Batch_ColumnHeader_Preset" xml:space="preserve">
+    <value>프리셋</value>
+  </data>
+  <data name="GamesPage_Batch_ColumnHeader_Version" xml:space="preserve">
+    <value>버전</value>
+  </data>
+  <data name="GamesPage_Batch_DllLabelTemplate" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="GamesPage_Batch_DownloadFailedTemplate" xml:space="preserve">
+    <value>{0}을(를) 다운로드할 수 없습니다. 변경된 게임은 없습니다.</value>
+  </data>
+  <data name="GamesPage_Batch_DownloadingTemplate" xml:space="preserve">
+    <value>{0} 다운로드 중…</value>
+  </data>
+  <data name="GamesPage_Batch_Error_Generic" xml:space="preserve">
+    <value>실패 (일부만 적용되었을 수 있으니 이 게임을 확인하세요)</value>
+  </data>
+  <data name="GamesPage_Batch_Error_OrphanBackup" xml:space="preserve">
+    <value>백업 DLL에 해당하는 게임 파일이 없습니다 (게임 파일을 직접 복구하세요)</value>
+  </data>
+  <data name="GamesPage_Batch_Error_PossiblyPartialTemplate" xml:space="preserve">
+    <value>{0} (일부만 적용되었을 수 있으니 이 게임을 확인하세요)</value>
+  </data>
+  <data name="GamesPage_Batch_Group_DLSS" xml:space="preserve">
+    <value>DLSS</value>
+  </data>
+  <data name="GamesPage_Batch_Group_FSR" xml:space="preserve">
+    <value>FSR</value>
+  </data>
+  <data name="GamesPage_Batch_Group_XeSS" xml:space="preserve">
+    <value>XeSS</value>
+  </data>
+  <data name="GamesPage_Batch_NeedsAdminTemplate" xml:space="preserve">
+    <value>게임 {0}개는 DLSS Swapper를 관리자 권한으로 실행해야 합니다</value>
+  </data>
+  <data name="GamesPage_Batch_NoChange" xml:space="preserve">
+    <value>변경 안 함</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_Skipped_NoAsset" xml:space="preserve">
+    <value>게임에 이 DLL이 없습니다</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_Skipped_NoProfile" xml:space="preserve">
+    <value>이 게임의 NVIDIA 드라이버 프로필을 찾을 수 없습니다</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_Skipped_Unsupported" xml:space="preserve">
+    <value>NVIDIA 프리셋을 사용할 수 없습니다</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_UnsupportedMessage" xml:space="preserve">
+    <value>이 시스템에서 지원되는 NVIDIA 드라이버가 감지되지 않아 프리셋을 사용할 수 없습니다.</value>
+  </data>
+  <data name="GamesPage_Batch_PresetForTypeTemplate" xml:space="preserve">
+    <value>{0} 프리셋</value>
+  </data>
+  <data name="GamesPage_Batch_PresetLabelTemplate" xml:space="preserve">
+    <value>{0} 프리셋 → {1}</value>
+  </data>
+  <data name="GamesPage_Batch_RestoreLabelTemplate" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_AlreadyOriginal" xml:space="preserve">
+    <value>이미 원본 DLL을 사용 중입니다</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_Incompatible" xml:space="preserve">
+    <value>호환되지 않는 DLSS 세대입니다</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_MixedGenerations" xml:space="preserve">
+    <value>게임에 여러 DLSS 세대가 섞여 있습니다</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_NoAsset" xml:space="preserve">
+    <value>게임에서 사용하지 않는 DLL 형식입니다</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_Processing" xml:space="preserve">
+    <value>게임을 처리 중입니다</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_Errors" xml:space="preserve">
+    <value>오류:</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_NotApplicableTemplate" xml:space="preserve">
+    <value>게임에 해당하지 않거나 필요 없는 변경 {0}건을 건너뛰었습니다.</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_Skipped" xml:space="preserve">
+    <value>건너뜀:</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_Swapped" xml:space="preserve">
+    <value>적용됨:</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_SwappedTemplate" xml:space="preserve">
+    <value>게임 {1}개에서 {0}건 변경</value>
+  </data>
+  <data name="GamesPage_Batch_SummaryTitle" xml:space="preserve">
+    <value>일괄 교체 결과</value>
+  </data>
+  <data name="GamesPage_Batch_Title" xml:space="preserve">
+    <value>선택한 게임에 DLL 적용</value>
+  </data>
+  <data name="GamesPage_Batch_VersionForTypeTemplate" xml:space="preserve">
+    <value>{0} 버전</value>
+  </data>
+  <data name="GamesPage_Batch_WaitingForDownload" xml:space="preserve">
+    <value>진행 중인 다운로드가 끝나기를 기다리는 중…</value>
+  </data>
+  <data name="GamesPage_BulkSwap" xml:space="preserve">
+    <value>일괄 교체</value>
+  </data>
   <data name="GamesPage_GroupGamesFromTheSameLibraryTogether" xml:space="preserve">
     <value>같은 라이브러리의 게임을 그룹화하기</value>
   </data>
@@ -455,6 +563,21 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   </data>
   <data name="GamesPage_ReloadingGame" xml:space="preserve">
     <value>게임 다시 불러오는 중</value>
+  </data>
+  <data name="GamesPage_SelectionMode_Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="GamesPage_SelectionMode_CountTemplate" xml:space="preserve">
+    <value>{0}개 선택됨</value>
+  </data>
+  <data name="GamesPage_SelectionMode_SelectAll" xml:space="preserve">
+    <value>모두 선택</value>
+  </data>
+  <data name="GamesPage_SelectionMode_SelectDlls" xml:space="preserve">
+    <value>DLL 선택</value>
+  </data>
+  <data name="GamesPage_SelectionMode_SelectNone" xml:space="preserve">
+    <value>선택 해제</value>
   </data>
   <data name="GamesPage_ShowHiddenGamesText" xml:space="preserve">
     <value>숨겨진 게임 표시 (실행 시 기본값은 꺼짐)</value>
@@ -554,6 +677,9 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="General_Name_DLSSD_Preset" xml:space="preserve">
     <value>DLSS RR 프리셋</value>
   </data>
+  <data name="General_Name_DLSSG_Preset" xml:space="preserve">
+    <value>DLSS FG 프리셋</value>
+  </data>
   <data name="General_Name_FSR_31_DX12" xml:space="preserve">
     <value>FSR 3.1 DirectX 12</value>
   </data>
@@ -624,8 +750,14 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="General_Search" xml:space="preserve">
     <value>검색</value>
   </data>
+  <data name="General_Size" xml:space="preserve">
+    <value>크기</value>
+  </data>
   <data name="General_Sorry" xml:space="preserve">
     <value>죄송합니다</value>
+  </data>
+  <data name="General_Status" xml:space="preserve">
+    <value>상태</value>
   </data>
   <data name="General_Success" xml:space="preserve">
     <value>성공</value>
@@ -648,17 +780,47 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="General_Yes" xml:space="preserve">
     <value>예</value>
   </data>
+  <data name="GitHubUpdater_CouldNotRunInstaller" xml:space="preserve">
+    <value>지금은 설치 프로그램을 실행할 수 없습니다. 나중에 다시 시도하거나 업데이트를 직접 설치해 주세요.</value>
+  </data>
   <data name="GitHubUpdater_CurrentVersionIsActualTemplate" xml:space="preserve">
     <value>현재 {0} 버전이 설치되어 있습니다.</value>
   </data>
   <data name="GitHubUpdater_DlssSwapperUpdated" xml:space="preserve">
     <value>DLSS Swapper가 방금 업데이트되었습니다</value>
   </data>
+  <data name="GitHubUpdater_DownloadComplete_Title" xml:space="preserve">
+    <value>다운로드 완료</value>
+  </data>
+  <data name="GitHubUpdater_DownloadingUpdate_Title" xml:space="preserve">
+    <value>업데이트 다운로드 중</value>
+  </data>
+  <data name="GitHubUpdater_DownloadProgress" xml:space="preserve">
+    <value>진행률</value>
+  </data>
+  <data name="GitHubUpdater_Install" xml:space="preserve">
+    <value>설치</value>
+  </data>
   <data name="GitHubUpdater_UpdateAvailable" xml:space="preserve">
     <value>업데이트 가능</value>
   </data>
+  <data name="GitHubUpdater_UpdateDownloadFailed" xml:space="preserve">
+    <value>업데이트를 다운로드할 수 없습니다.</value>
+  </data>
+  <data name="GitHubUpdater_UpdateReadyToInstall" xml:space="preserve">
+    <value>업데이트를 설치할 준비가 되었습니다.</value>
+  </data>
+  <data name="GitHubUpdater_Updating_Title" xml:space="preserve">
+    <value>업데이트 중</value>
+  </data>
+  <data name="GitHubUpdater_ViewUpdate" xml:space="preserve">
+    <value>업데이트 보기</value>
+  </data>
   <data name="LibraryPage_AlreadyDownloaded" xml:space="preserve">
     <value>이미 다운로드됨.</value>
+  </data>
+  <data name="LibraryPage_CouldNotImportFromDriver" xml:space="preserve">
+    <value>드라이버에서 가져올 DLL을 찾을 수 없습니다</value>
   </data>
   <data name="LibraryPage_CouldNotLoadImportedDlls" xml:space="preserve">
     <value>가져온 DLL을 불러올 수 없습니다</value>
@@ -696,6 +858,12 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="LibraryPage_DllRecordInfo_Label" xml:space="preserve">
     <value>라벨</value>
   </data>
+  <data name="LibraryPage_DownloadedCount" xml:space="preserve">
+    <value>다운로드됨: </value>
+  </data>
+  <data name="LibraryPage_DownloadFromNVIDIA" xml:space="preserve">
+    <value>NVIDIA에서 다운로드</value>
+  </data>
   <data name="LibraryPage_DownloadLatest" xml:space="preserve">
     <value>최신 버전 다운로드</value>
   </data>
@@ -704,6 +872,12 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   </data>
   <data name="LibraryPage_DownloadsStarted_Title" xml:space="preserve">
     <value>다운로드 시작됨</value>
+  </data>
+  <data name="LibraryPage_Error_NVIDIA_Downloading" xml:space="preserve">
+    <value>NVIDIA 서버에서 파일 목록을 가져올 수 없습니다. 나중에 다시 시도하거나 DLSS Swapper 업데이트를 확인해 주세요.</value>
+  </data>
+  <data name="LibraryPage_Error_NVIDIA_Importing" xml:space="preserve">
+    <value>NVIDIA 서버에서 가져오기를 할 수 없습니다. 나중에 다시 시도하거나 DLSS Swapper 업데이트를 확인해 주세요.</value>
   </data>
   <data name="LibraryPage_ExportedDLLs" xml:space="preserve">
     <value>내보낸 DLL:</value>
@@ -714,6 +888,12 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="LibraryPage_ExportedDllTemplate" xml:space="preserve">
     <value>{0} DLL을 내보냈습니다.</value>
   </data>
+  <data name="LibraryPage_Exporting" xml:space="preserve">
+    <value>내보내는 중</value>
+  </data>
+  <data name="LibraryPage_FetchingFileList" xml:space="preserve">
+    <value>파일 목록 가져오는 중</value>
+  </data>
   <data name="LibraryPage_FileNotFound" xml:space="preserve">
     <value>파일을 찾을 수 없습니다.</value>
   </data>
@@ -722,6 +902,21 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   </data>
   <data name="LibraryPage_ImportedAsExistingRecord" xml:space="preserve">
     <value>기존 DLL 기록으로 가져왔습니다.</value>
+  </data>
+  <data name="LibraryPage_ImportedDLLs" xml:space="preserve">
+    <value>가져온 DLL: </value>
+  </data>
+  <data name="LibraryPage_ImportFrom_DownloadFromServer" xml:space="preserve">
+    <value>서버에서 다운로드</value>
+  </data>
+  <data name="LibraryPage_ImportFrom_Driver" xml:space="preserve">
+    <value>드라이버에서</value>
+  </data>
+  <data name="LibraryPage_ImportFrom_LocalFiles" xml:space="preserve">
+    <value>로컬 파일에서</value>
+  </data>
+  <data name="LibraryPage_ImportFromNVIDIADriver" xml:space="preserve">
+    <value>NVIDIA 드라이버에서 가져오기</value>
   </data>
   <data name="LibraryPage_Importing" xml:space="preserve">
     <value>가져오는 중</value>
@@ -749,6 +944,9 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   </data>
   <data name="LibraryPage_ProcessedDlls" xml:space="preserve">
     <value>처리된 DLL:</value>
+  </data>
+  <data name="LibraryPage_ProgressPercent" xml:space="preserve">
+    <value>진행률: </value>
   </data>
   <data name="LibraryPage_Title" xml:space="preserve">
     <value>라이브러리</value>
@@ -789,6 +987,9 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Title" xml:space="preserve">
     <value>멀티플레이 게임 시 주의사항</value>
+  </data>
+  <data name="MainWindow_UpdateAvailableBannerTitle" xml:space="preserve">
+    <value>새 버전이 있습니다:</value>
   </data>
   <data name="NetworkTesterPage_BrowserTesterStillDoesNotWork" xml:space="preserve">
     <value>여전히 작동하지 않음</value>
@@ -864,6 +1065,27 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="NetworkTesterPage_WindowTitle" xml:space="preserve">
     <value>네트워크 테스터</value>
   </data>
+  <data name="ProxySettings_Password" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="ProxySettings_Server" xml:space="preserve">
+    <value>서버</value>
+  </data>
+  <data name="ProxySettings_ServerPrefixWarning" xml:space="preserve">
+    <value>프록시 서버 URL이 올바르고 http:// 또는 https://로 시작하는지 확인하세요</value>
+  </data>
+  <data name="ProxySettings_UseAuthentication" xml:space="preserve">
+    <value>인증 사용</value>
+  </data>
+  <data name="ProxySettings_UseProxySettings" xml:space="preserve">
+    <value>프록시 설정 사용</value>
+  </data>
+  <data name="ProxySettings_Username" xml:space="preserve">
+    <value>사용자 이름</value>
+  </data>
+  <data name="ProxySettings_WarningMessage" xml:space="preserve">
+    <value>프록시 설정은 안전하게 보관하기 위해 Windows 자격 증명 관리자에 저장됩니다. 따라서 "포터블" 앱을 다른 곳으로 옮겨도 이 설정은 함께 옮겨지지 않습니다.</value>
+  </data>
   <data name="SettingsPage_About" xml:space="preserve">
     <value>정보</value>
   </data>
@@ -921,6 +1143,12 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="SettingsPage_DLSSDeveloperOptions_VerboseLogging" xml:space="preserve">
     <value>상세 로깅 (Verbose)</value>
   </data>
+  <data name="SettingsPage_DLSSDOptions_GlobalPreset" xml:space="preserve">
+    <value>글로벌 Ray Reconstruction 프리셋</value>
+  </data>
+  <data name="SettingsPage_DLSSGOptions_GlobalPreset" xml:space="preserve">
+    <value>글로벌 Frame Generation 프리셋</value>
+  </data>
   <data name="SettingsPage_DLSSOptions" xml:space="preserve">
     <value>DLSS 옵션</value>
   </data>
@@ -972,6 +1200,9 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   <data name="SettingsPage_Logging_Warning" xml:space="preserve">
     <value>경고 (Warning)</value>
   </data>
+  <data name="SettingsPage_Networking" xml:space="preserve">
+    <value>네트워크</value>
+  </data>
   <data name="SettingsPage_NoNewUpdatesAvailable" xml:space="preserve">
     <value>새로운 업데이트가 없습니다.</value>
   </data>
@@ -989,6 +1220,9 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
   </data>
   <data name="SettingsPage_PathAlreadyIgnored" xml:space="preserve">
     <value>경로 {0}은(는) 이미 제외 목록에 있습니다.</value>
+  </data>
+  <data name="SettingsPage_ProxySettings" xml:space="preserve">
+    <value>프록시 설정</value>
   </data>
   <data name="SettingsPage_SettingsAllowUntrusted" xml:space="preserve">
     <value>신뢰할 수 없는 항목 허용</value>

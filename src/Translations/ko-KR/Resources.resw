@@ -447,7 +447,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>오류:</value>
   </data>
   <data name="GamesPage_Batch_Summary_NotApplicableTemplate" xml:space="preserve">
-    <value>게임에 해당하지 않거나 필요 없는 변경 {0}건을 건너뛰었습니다.</value>
+    <value>게임에 적용할 수 없거나 변경할 필요가 없어 {0}건을 건너뛰었습니다.</value>
   </data>
   <data name="GamesPage_Batch_Summary_Skipped" xml:space="preserve">
     <value>건너뜀:</value>
@@ -495,7 +495,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>게임 추가 오류</value>
   </data>
   <data name="GamesPage_ManuallyAdding_InfoHtml" xml:space="preserve">
-    <value>&lt;i&gt;games&lt;/i&gt; 디렉토리가 아닌 해당 &lt;i&gt;game&lt;/i&gt; 디렉토리를 선택해야 합니다.&lt;br/&gt;&lt;br/&gt;예를 들어, 게임이 다음 경로에 있다면:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;MyGamesFolder&lt;/b&gt; 디렉토리가 아닌 &lt;b&gt;MyFavGame&lt;/b&gt; 디렉토리를 선택해야 합니다.</value>
+    <value>&lt;i&gt;여러 게임을 모아 둔&lt;/i&gt; 디렉토리가 아닌 &lt;i&gt;개별 게임의&lt;/i&gt; 디렉토리를 선택해야 합니다.&lt;br/&gt;&lt;br/&gt;예를 들어, 게임이 다음 경로에 있다면:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;MyGamesFolder&lt;/b&gt; 디렉토리가 아닌 &lt;b&gt;MyFavGame&lt;/b&gt; 디렉토리를 선택해야 합니다.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteMessage" xml:space="preserve">
     <value>DLSS Swapper는 설치된 게임 라이브러리에서 자동으로 게임을 찾아야 합니다.
@@ -873,7 +873,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>NVIDIA 서버에서 파일 목록을 가져올 수 없습니다. 나중에 다시 시도하거나 DLSS Swapper 업데이트를 확인해 주세요.</value>
   </data>
   <data name="LibraryPage_Error_NVIDIA_Importing" xml:space="preserve">
-    <value>NVIDIA 서버에서 가져오기를 할 수 없습니다. 나중에 다시 시도하거나 DLSS Swapper 업데이트를 확인해 주세요.</value>
+    <value>NVIDIA 서버에서 가져올 수 없습니다. 나중에 다시 시도하거나 DLSS Swapper 업데이트를 확인해 주세요.</value>
   </data>
   <data name="LibraryPage_ExportedDLLs" xml:space="preserve">
     <value>내보낸 DLL: </value>

@@ -402,7 +402,7 @@ DLL 버전마다 지원하는 프리셋이 다릅니다.
     <value>XeSS</value>
   </data>
   <data name="GamesPage_Batch_NeedsAdminTemplate" xml:space="preserve">
-    <value>게임 {0}개는 DLSS Swapper를 관리자 권한으로 실행해야 합니다</value>
+    <value>게임 {0}개를 변경하려면 DLSS Swapper를 관리자 권한으로 실행해야 합니다</value>
   </data>
   <data name="GamesPage_Batch_NoChange" xml:space="preserve">
     <value>변경 안 함</value>

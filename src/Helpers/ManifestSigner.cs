@@ -68,8 +68,9 @@ internal class ManifestSigner
                 {
                     var publicKey = """
                         -----BEGIN PUBLIC KEY-----
-                        MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEl6eA+HFaR1AHwUH5kl05GHlJugqw
-                        cMzsmfWQ/rv1zuRWbHwPuqMEc0O5TDP9fpy9WoXyPJ1nDVuO8Hrnxo18bw==
+                        MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEcSgcfyHg+UcEumltWS+1QATGGaFgp2vZ
+                        zfSQ/WQKMCHv5G+9yEhQLd3zzIAK2VydrBMS0HDswqbVftU0mt8rpFJUKxL1gx2w
+                        DjitpMeCRfJB5ikrejWJeDAav/31Jq+1
                         -----END PUBLIC KEY-----
                         """;
 

@@ -56,9 +56,9 @@ internal class DLLManager
                 if (DateTimeOffset.TryParse(buildDateString, CultureInfo.InvariantCulture, out var buildDate))
                 {
                     var manifestFileInfo = new FileInfo(manifestFile);
-                    var universalTimes = buildDate.ToUniversalTime();
+                    var buildDateInUniversalTime = buildDate.ToUniversalTime();
 
-                    if (buildDate.ToUniversalTime() > manifestFileInfo.LastWriteTimeUtc)
+                    if (buildDateInUniversalTime > manifestFileInfo.LastWriteTimeUtc)
                     {
                         using (var staticManifestStream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DLSS_Swapper.Assets.static_manifest.json"))
                         {
@@ -241,6 +241,16 @@ internal class DLLManager
                 var isValid = await manifestSigner.ValidateManifestSignatureAsync(memoryStream);
                 if (isValid == false)
                 {
+                    // Output json as a test
+                    /*
+                    memoryStream.Position = 0;
+
+                    using (var streamReader = new StreamReader(memoryStream, leaveOpen: true))
+                    {
+                        var manifestString = await streamReader.ReadToEndAsync();
+                    }
+                    */
+
                     throw new Exception($"Manifest signature invalid. Manifest at {manifestUrl} may be tampered with.");
                 }
 

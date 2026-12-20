@@ -81,17 +81,29 @@
   <data name="DllZipInvalidNoDllFound" xml:space="preserve">
     <value>O arquivo zip da DLL é inválido (nenhuma DLL encontrada).</value>
   </data>
+  <data name="DLSS_Preset_AlwaysUseLatest" xml:space="preserve">
+    <value>Recomendada pela NVIDIA</value>
+  </data>
+  <data name="DLSS_Preset_Default" xml:space="preserve">
+    <value>Padrão</value>
+  </data>
+  <data name="DLSS_Preset_Letter" xml:space="preserve">
+    <value>Predefinição {0}</value>
+  </data>
+  <data name="DLSS_Preset_Letter_Deprecated" xml:space="preserve">
+    <value>Predefinição {0} (obsoleta)</value>
+  </data>
   <data name="FailedToLaunchPage_DlssSwapperFailedToLaunch" xml:space="preserve">
     <value>Falha ao iniciar o DLSS Swapper</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial1" xml:space="preserve">
-    <value>Por favor, abra uma</value>
+    <value>Por favor, abra uma </value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial2" xml:space="preserve">
     <value>nova issue</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial3" xml:space="preserve">
-    <value>no repositório do GitHub do DLSS Swapper e forneça as informações abaixo na seção de contexto adicional.</value>
+    <value> no repositório do GitHub do DLSS Swapper e forneça as informações abaixo na seção de contexto adicional.</value>
   </data>
   <data name="FailedToLaunchPage_WindowTitle" xml:space="preserve">
     <value>Falha ao iniciar</value>
@@ -106,13 +118,13 @@
     <value>Remover capa personalizada?</value>
   </data>
   <data name="GameHistoryControl_AssetTypeHeader" xml:space="preserve">
-    <value>Asset Type</value>
+    <value>Tipo de DLL</value>
   </data>
   <data name="GameHistoryControl_EventTimeHeader" xml:space="preserve">
-    <value>Event Time</value>
+    <value>Data e hora</value>
   </data>
   <data name="GameHistoryControl_EventTypeHeader" xml:space="preserve">
-    <value>Event Type</value>
+    <value>Tipo de evento</value>
   </data>
   <data name="GameHistoryControl_NoHistoryLabel" xml:space="preserve">
     <value>Nenhum histórico encontrado.</value>
@@ -138,8 +150,14 @@
   <data name="GamePage_AddCustomCover" xml:space="preserve">
     <value>Adicionar capa personalizada</value>
   </data>
+  <data name="GamePage_CantLaunchFromLibraryTemplate" xml:space="preserve">
+    <value>No momento, não é possível iniciar jogos da sua biblioteca {0}.</value>
+  </data>
   <data name="GamePage_ClickToFavorite" xml:space="preserve">
     <value>Clique para favoritar</value>
+  </data>
+  <data name="GamePage_ClickToHide" xml:space="preserve">
+    <value>Clique para ocultar</value>
   </data>
   <data name="GamePage_CouldNotFindGameInstallPathTemplate" xml:space="preserve">
     <value>Caminho não encontrado: "{0}".</value>
@@ -220,6 +238,18 @@ Para verificar qual predefinição está sendo usada, ative o indicador DLSS na 
   <data name="GamePage_NotReadyToPlayState" xml:space="preserve">
     <value>Este jogo não está pronto para jogar.</value>
   </data>
+  <data name="GamePage_NVAPIError_Admin_Message" xml:space="preserve">
+    <value>Ocorreu um erro na NVAPI. Mais informações foram gravadas no log de erros.</value>
+  </data>
+  <data name="GamePage_NVAPIError_Message" xml:space="preserve">
+    <value>Ocorreu um erro na NVAPI. Executar o aplicativo como administrador pode resolver o problema. Mais informações foram gravadas no log de erros.</value>
+  </data>
+  <data name="GamePage_NVAPIError_Title" xml:space="preserve">
+    <value>Erro na NVAPI</value>
+  </data>
+  <data name="GamePage_NVAPIError_Tooltip" xml:space="preserve">
+    <value>Ocorreu um erro na NVAPI. Clique para mais informações.</value>
+  </data>
   <data name="GamePage_OpenDllLocation" xml:space="preserve">
     <value>Abrir localização da DLL</value>
   </data>
@@ -228,6 +258,9 @@ Para verificar qual predefinição está sendo usada, ative o indicador DLSS na 
   </data>
   <data name="GamePage_ProcessingPleaseWaitTemplate" xml:space="preserve">
     <value>{0} ainda está processando. Aguarde a conclusão do carregamento antes de abrir.</value>
+  </data>
+  <data name="GamePage_ResetAll" xml:space="preserve">
+    <value>Redefinir tudo</value>
   </data>
   <data name="GamePage_RestoreOriginalDll" xml:space="preserve">
     <value>Restaurar DLL original</value>
@@ -435,6 +468,9 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   <data name="GamesPage_NewDllsFound" xml:space="preserve">
     <value>Novas DLLs encontradas</value>
   </data>
+  <data name="GamesPage_ReloadingGame" xml:space="preserve">
+    <value>Recarregando jogo</value>
+  </data>
   <data name="GamesPage_SelectionMode_Close" xml:space="preserve">
     <value>Fechar</value>
   </data>
@@ -449,6 +485,9 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   </data>
   <data name="GamesPage_SelectionMode_SelectNone" xml:space="preserve">
     <value>Desmarcar todos</value>
+  </data>
+  <data name="GamesPage_ShowHiddenGamesText" xml:space="preserve">
+    <value>Mostrar jogos ocultos (desativado por padrão ao abrir o aplicativo)</value>
   </data>
   <data name="GamesPage_Title" xml:space="preserve">
     <value>Jogos</value>
@@ -513,6 +552,9 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   <data name="General_Help" xml:space="preserve">
     <value>Ajuda</value>
   </data>
+  <data name="General_Hidden" xml:space="preserve">
+    <value>Oculto</value>
+  </data>
   <data name="General_Import" xml:space="preserve">
     <value>Importar</value>
   </data>
@@ -525,11 +567,50 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   <data name="General_Name" xml:space="preserve">
     <value>Nome</value>
   </data>
+  <data name="General_Name_DLSS" xml:space="preserve">
+    <value>DLSS</value>
+  </data>
+  <data name="General_Name_DLSS_D" xml:space="preserve">
+    <value>DLSS Ray Reconstruction</value>
+  </data>
+  <data name="General_Name_DLSS_G" xml:space="preserve">
+    <value>DLSS Frame Generation</value>
+  </data>
+  <data name="General_Name_DLSS_Preset" xml:space="preserve">
+    <value>Predefinição do DLSS</value>
+  </data>
+  <data name="General_Name_DLSSD_Preset" xml:space="preserve">
+    <value>Predefinição do DLSS RR</value>
+  </data>
+  <data name="General_Name_DLSSG_Preset" xml:space="preserve">
+    <value>Predefinição do DLSS FG</value>
+  </data>
+  <data name="General_Name_FSR_31_DX12" xml:space="preserve">
+    <value>FSR 3.1 DirectX 12</value>
+  </data>
+  <data name="General_Name_FSR_31_VK" xml:space="preserve">
+    <value>FSR 3.1 Vulkan</value>
+  </data>
+  <data name="General_Name_XeLL" xml:space="preserve">
+    <value>XeLL</value>
+  </data>
+  <data name="General_Name_XeSS" xml:space="preserve">
+    <value>XeSS</value>
+  </data>
+  <data name="General_Name_XeSS_DX11" xml:space="preserve">
+    <value>XeSS (DX11)</value>
+  </data>
+  <data name="General_Name_XeSS_FG" xml:space="preserve">
+    <value>XeSS Frame Generation</value>
+  </data>
   <data name="General_No" xml:space="preserve">
     <value>Não</value>
   </data>
   <data name="General_None" xml:space="preserve">
     <value>Nenhum</value>
+  </data>
+  <data name="General_NotFound" xml:space="preserve">
+    <value>Não encontrado</value>
   </data>
   <data name="General_NotSupported" xml:space="preserve">
     <value>Não suportado</value>
@@ -542,6 +623,9 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   </data>
   <data name="General_OpenFolder" xml:space="preserve">
     <value>Abrir pasta</value>
+  </data>
+  <data name="General_OpenLogsDirectory" xml:space="preserve">
+    <value>Abrir pasta de logs</value>
   </data>
   <data name="General_Optional" xml:space="preserve">
     <value>(opcional)</value>
@@ -570,8 +654,14 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   <data name="General_Search" xml:space="preserve">
     <value>Buscar</value>
   </data>
+  <data name="General_Size" xml:space="preserve">
+    <value>Tamanho</value>
+  </data>
   <data name="General_Sorry" xml:space="preserve">
     <value>Desculpe</value>
+  </data>
+  <data name="General_Status" xml:space="preserve">
+    <value>Status</value>
   </data>
   <data name="General_Success" xml:space="preserve">
     <value>Sucesso</value>
@@ -594,17 +684,47 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   <data name="General_Yes" xml:space="preserve">
     <value>Sim</value>
   </data>
+  <data name="GitHubUpdater_CouldNotRunInstaller" xml:space="preserve">
+    <value>Não foi possível executar o instalador no momento. Tente novamente mais tarde ou instale a atualização manualmente.</value>
+  </data>
   <data name="GitHubUpdater_CurrentVersionIsActualTemplate" xml:space="preserve">
     <value>Você tem atualmente o {0} instalado.</value>
   </data>
   <data name="GitHubUpdater_DlssSwapperUpdated" xml:space="preserve">
     <value>DLSS Swapper foi atualizado</value>
   </data>
+  <data name="GitHubUpdater_DownloadComplete_Title" xml:space="preserve">
+    <value>Download concluído</value>
+  </data>
+  <data name="GitHubUpdater_DownloadingUpdate_Title" xml:space="preserve">
+    <value>Baixando atualização</value>
+  </data>
+  <data name="GitHubUpdater_DownloadProgress" xml:space="preserve">
+    <value>Progresso</value>
+  </data>
+  <data name="GitHubUpdater_Install" xml:space="preserve">
+    <value>Instalar</value>
+  </data>
   <data name="GitHubUpdater_UpdateAvailable" xml:space="preserve">
     <value>Atualização disponível</value>
   </data>
+  <data name="GitHubUpdater_UpdateDownloadFailed" xml:space="preserve">
+    <value>Não foi possível baixar a atualização.</value>
+  </data>
+  <data name="GitHubUpdater_UpdateReadyToInstall" xml:space="preserve">
+    <value>A atualização está pronta para ser instalada.</value>
+  </data>
+  <data name="GitHubUpdater_Updating_Title" xml:space="preserve">
+    <value>Atualizando</value>
+  </data>
+  <data name="GitHubUpdater_ViewUpdate" xml:space="preserve">
+    <value>Ver atualização</value>
+  </data>
   <data name="LibraryPage_AlreadyDownloaded" xml:space="preserve">
     <value>Já baixado.</value>
+  </data>
+  <data name="LibraryPage_CouldNotImportFromDriver" xml:space="preserve">
+    <value>Não foi possível encontrar DLLs para importar do driver</value>
   </data>
   <data name="LibraryPage_CouldNotLoadImportedDlls" xml:space="preserve">
     <value>Não foi possível carregar as DLLs importadas.</value>
@@ -634,13 +754,22 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
     <value>Hash</value>
   </data>
   <data name="LibraryPage_DllRecordInfo_InternalName" xml:space="preserve">
-    <value>Internal Name</value>
+    <value>Nome interno</value>
   </data>
   <data name="LibraryPage_DllRecordInfo_InternalNameExtra" xml:space="preserve">
-    <value>Internal Name Extra</value>
+    <value>Nome interno (extra)</value>
   </data>
   <data name="LibraryPage_DllRecordInfo_Label" xml:space="preserve">
     <value>Rótulo</value>
+  </data>
+  <data name="LibraryPage_DownloadedCount" xml:space="preserve">
+    <value>Baixados: </value>
+  </data>
+  <data name="LibraryPage_DownloadFromNVIDIA" xml:space="preserve">
+    <value>Baixar da NVIDIA</value>
+  </data>
+  <data name="LibraryPage_DownloadLatest" xml:space="preserve">
+    <value>Baixar mais recentes</value>
   </data>
   <data name="LibraryPage_DownloadsStarted_Message" xml:space="preserve">
     <value>{0} novos downloads iniciados.</value>
@@ -648,14 +777,26 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   <data name="LibraryPage_DownloadsStarted_Title" xml:space="preserve">
     <value>Downloads iniciados</value>
   </data>
+  <data name="LibraryPage_Error_NVIDIA_Downloading" xml:space="preserve">
+    <value>Não foi possível obter a lista de arquivos dos servidores da NVIDIA. Tente novamente mais tarde ou verifique se há atualizações do DLSS Swapper.</value>
+  </data>
+  <data name="LibraryPage_Error_NVIDIA_Importing" xml:space="preserve">
+    <value>Não foi possível importar dos servidores da NVIDIA. Tente novamente mais tarde ou verifique se há atualizações do DLSS Swapper.</value>
+  </data>
   <data name="LibraryPage_ExportedDLLs" xml:space="preserve">
-    <value>DLLs exportadas:</value>
+    <value>DLLs exportadas: </value>
   </data>
   <data name="LibraryPage_ExportedDLLsCount_Message" xml:space="preserve">
     <value>{0} DLLs exportadas.</value>
   </data>
   <data name="LibraryPage_ExportedDllTemplate" xml:space="preserve">
     <value>DLL exportada {0}.</value>
+  </data>
+  <data name="LibraryPage_Exporting" xml:space="preserve">
+    <value>Exportando</value>
+  </data>
+  <data name="LibraryPage_FetchingFileList" xml:space="preserve">
+    <value>Obtendo lista de arquivos</value>
   </data>
   <data name="LibraryPage_FileNotFound" xml:space="preserve">
     <value>Arquivo não encontrado.</value>
@@ -665,6 +806,21 @@ Se você verificou tudo isso e seu jogo ainda não aparece, pode ser um bug. Agr
   </data>
   <data name="LibraryPage_ImportedAsExistingRecord" xml:space="preserve">
     <value>Importado como registro de DLL existente.</value>
+  </data>
+  <data name="LibraryPage_ImportedDLLs" xml:space="preserve">
+    <value>DLLs importadas: </value>
+  </data>
+  <data name="LibraryPage_ImportFrom_DownloadFromServer" xml:space="preserve">
+    <value>Baixar do servidor</value>
+  </data>
+  <data name="LibraryPage_ImportFrom_Driver" xml:space="preserve">
+    <value>Do driver</value>
+  </data>
+  <data name="LibraryPage_ImportFrom_LocalFiles" xml:space="preserve">
+    <value>De arquivos locais</value>
+  </data>
+  <data name="LibraryPage_ImportFromNVIDIADriver" xml:space="preserve">
+    <value>Importar do driver NVIDIA</value>
   </data>
   <data name="LibraryPage_Importing" xml:space="preserve">
     <value>Importando</value>
@@ -689,7 +845,10 @@ Importe apenas DLLs de fontes confiáveis.</value>
     <value>Nenhuma nova DLL</value>
   </data>
   <data name="LibraryPage_ProcessedDlls" xml:space="preserve">
-    <value>DLLs processadas:</value>
+    <value>DLLs processadas: </value>
+  </data>
+  <data name="LibraryPage_ProgressPercent" xml:space="preserve">
+    <value>Progresso: </value>
   </data>
   <data name="LibraryPage_Title" xml:space="preserve">
     <value>Biblioteca</value>
@@ -730,6 +889,9 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Title" xml:space="preserve">
     <value>Nota para jogos multiplayer</value>
+  </data>
+  <data name="MainWindow_UpdateAvailableBannerTitle" xml:space="preserve">
+    <value>Nova versão disponível:</value>
   </data>
   <data name="NetworkTesterPage_BrowserTesterStillDoesNotWork" xml:space="preserve">
     <value>Ainda não funciona</value>
@@ -803,6 +965,27 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
   <data name="NetworkTesterPage_WindowTitle" xml:space="preserve">
     <value>Teste de Rede</value>
   </data>
+  <data name="ProxySettings_Password" xml:space="preserve">
+    <value>Senha</value>
+  </data>
+  <data name="ProxySettings_Server" xml:space="preserve">
+    <value>Servidor</value>
+  </data>
+  <data name="ProxySettings_ServerPrefixWarning" xml:space="preserve">
+    <value>Verifique se a URL do servidor proxy é válida e começa com http:// ou https://</value>
+  </data>
+  <data name="ProxySettings_UseAuthentication" xml:space="preserve">
+    <value>Usar autenticação</value>
+  </data>
+  <data name="ProxySettings_UseProxySettings" xml:space="preserve">
+    <value>Usar configurações de proxy</value>
+  </data>
+  <data name="ProxySettings_Username" xml:space="preserve">
+    <value>Nome de usuário</value>
+  </data>
+  <data name="ProxySettings_WarningMessage" xml:space="preserve">
+    <value>Para manter as configurações de proxy seguras, elas ficam guardadas no Gerenciador de Credenciais do Windows. Por isso, a versão "portátil" do aplicativo deixa de ser totalmente portátil.</value>
+  </data>
   <data name="SettingsPage_About" xml:space="preserve">
     <value>Sobre</value>
   </data>
@@ -820,6 +1003,12 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
   </data>
   <data name="SettingsPage_AppliesOnlyToDllPickerNotLibrary" xml:space="preserve">
     <value>Isso se aplica apenas ao seletor de DLLs, não à página da biblioteca.</value>
+  </data>
+  <data name="SettingsPage_BuildCommit" xml:space="preserve">
+    <value>Commit da compilação</value>
+  </data>
+  <data name="SettingsPage_BuildDate" xml:space="preserve">
+    <value>Data da compilação</value>
   </data>
   <data name="SettingsPage_CouldNotOpenLogFileTryManual" xml:space="preserve">
     <value>Não foi possível abrir o arquivo de log diretamente pelo DLSS Swapper. Tente abrir manualmente.</value>
@@ -851,11 +1040,17 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
   <data name="SettingsPage_DLSSDeveloperOptions_VerboseLogging" xml:space="preserve">
     <value>Log detalhado</value>
   </data>
+  <data name="SettingsPage_DLSSDOptions_GlobalPreset" xml:space="preserve">
+    <value>Predefinição global do Ray Reconstruction</value>
+  </data>
+  <data name="SettingsPage_DLSSGOptions_GlobalPreset" xml:space="preserve">
+    <value>Predefinição global do Frame Generation</value>
+  </data>
   <data name="SettingsPage_DLSSOptions" xml:space="preserve">
     <value>Opções de DLSS</value>
   </data>
   <data name="SettingsPage_DLSSOptions_GlobalPreset" xml:space="preserve">
-    <value>Predefinição global</value>
+    <value>Predefinição global do Super Resolution</value>
   </data>
   <data name="SettingsPage_GameLibraries" xml:space="preserve">
     <value>Bibliotecas de jogos</value>
@@ -884,6 +1079,27 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
   <data name="SettingsPage_Logging" xml:space="preserve">
     <value>Registro (log)</value>
   </data>
+  <data name="SettingsPage_Logging_Debug" xml:space="preserve">
+    <value>Depuração</value>
+  </data>
+  <data name="SettingsPage_Logging_Error" xml:space="preserve">
+    <value>Erro</value>
+  </data>
+  <data name="SettingsPage_Logging_Info" xml:space="preserve">
+    <value>Informações</value>
+  </data>
+  <data name="SettingsPage_Logging_Off" xml:space="preserve">
+    <value>Desativado</value>
+  </data>
+  <data name="SettingsPage_Logging_Verbose" xml:space="preserve">
+    <value>Detalhado</value>
+  </data>
+  <data name="SettingsPage_Logging_Warning" xml:space="preserve">
+    <value>Aviso</value>
+  </data>
+  <data name="SettingsPage_Networking" xml:space="preserve">
+    <value>Rede</value>
+  </data>
   <data name="SettingsPage_NoNewUpdatesAvailable" xml:space="preserve">
     <value>Nenhuma nova atualização disponível.</value>
   </data>
@@ -901,6 +1117,9 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
   </data>
   <data name="SettingsPage_PathAlreadyIgnored" xml:space="preserve">
     <value>O caminho {0} já está ignorado.</value>
+  </data>
+  <data name="SettingsPage_ProxySettings" xml:space="preserve">
+    <value>Configurações de proxy</value>
   </data>
   <data name="SettingsPage_SettingsAllowUntrusted" xml:space="preserve">
     <value>Permitir não confiáveis</value>
@@ -930,7 +1149,7 @@ Recomendamos cautela ao usar isso em jogos multiplayer.</value>
     <value>Solução de problemas</value>
   </data>
   <data name="SettingsPage_YourCurrentLogFile" xml:space="preserve">
-    <value>Seu arquivo de log atual é</value>
+    <value>Seu arquivo de log atual é </value>
   </data>
   <data name="TranslationToolboxPage_AdminError" xml:space="preserve">
     <value>Você não pode usar a ferramenta de tradução com o aplicativo sendo executado como administrador. Reinicie o aplicativo.</value>

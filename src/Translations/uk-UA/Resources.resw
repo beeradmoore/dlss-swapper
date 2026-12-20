@@ -142,7 +142,7 @@
     <value>DLL невідомого типу</value>
   </data>
   <data name="DllManager_UntrustedDll" xml:space="preserve">
-    <value>Ця DLL не є довіреною в Windows.</value>
+    <value>Windows не довіряє цій DLL.</value>
   </data>
   <data name="DllRecord_CouldNotDownloadAssetTypeTemplate" xml:space="preserve">
     <value>Не вдалося завантажити {0} DLL. Спробуйте пізніше або перегляньте журнали, щоб дізнатися причину.</value>
@@ -154,7 +154,7 @@
     <value>Імпортовано</value>
   </data>
   <data name="DllRecord_RequiresDownload" xml:space="preserve">
-    <value>Необхідне завантаження</value>
+    <value>Потрібно завантажити</value>
   </data>
   <data name="DllZipInvalidNoDllFound" xml:space="preserve">
     <value>Архів DLL пошкоджено (DLL не знайдено).</value>
@@ -163,7 +163,7 @@
     <value>Рекомендовано NVIDIA</value>
   </data>
   <data name="DLSS_Preset_Default" xml:space="preserve">
-    <value>За замовчуванням</value>
+    <value>Типовий</value>
   </data>
   <data name="DLSS_Preset_Letter" xml:space="preserve">
     <value>Пресет {0}</value>
@@ -175,28 +175,28 @@
     <value>Не вдалося запустити DLSS Swapper</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial1" xml:space="preserve">
-    <value>Будь ласка, відкрийте</value>
+    <value>Будь ласка, повідомте про</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial2" xml:space="preserve">
-    <value>нову проблему</value>
+    <value>проблему</value>
   </data>
   <data name="FailedToLaunchPage_PleaseOpenIssuePartial3" xml:space="preserve">
-    <value> у репозиторії DLSS Swapper на GitHub та надайте наступну інформацію в розділі додаткового контексту.</value>
+    <value> у репозиторії DLSS Swapper на GitHub і додайте наведені нижче відомості в розділ «Additional context».</value>
   </data>
   <data name="FailedToLaunchPage_WindowTitle" xml:space="preserve">
     <value>Не вдалося запустити</value>
   </data>
   <data name="Game_AreYouSureRemoveCustomCover" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити власне зображення обкладинки?</value>
+    <value>Справді вилучити власне зображення обкладинки?</value>
   </data>
   <data name="Game_CurrentlyProcessing" xml:space="preserve">
     <value>Гра зараз обробляється</value>
   </data>
   <data name="Game_CustomCoverRemove" xml:space="preserve">
-    <value>Видалити власну обкладинку?</value>
+    <value>Вилучити власну обкладинку?</value>
   </data>
   <data name="GameHistoryControl_AssetTypeHeader" xml:space="preserve">
-    <value>Тип ресурсу</value>
+    <value>Тип DLL</value>
   </data>
   <data name="GameHistoryControl_EventTimeHeader" xml:space="preserve">
     <value>Час події</value>
@@ -253,29 +253,29 @@
     <value>Початок завантаження</value>
   </data>
   <data name="GamePage_DllPicker_WaitToDownloadBeforeSwapping" xml:space="preserve">
-    <value>Будь ласка, зачекайте завершення завантаження, перш ніж виконувати заміну.</value>
+    <value>Зачекайте, доки завершиться завантаження, перш ніж замінювати DLL.</value>
   </data>
   <data name="GamePage_DLSSPresetInfo" xml:space="preserve">
     <value>Інформація про пресет</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_Message" xml:space="preserve">
-    <value>Пресети DLSS містяться у DLSS DLL, що знаходяться в каталозі встановлення вашої гри. Різні DLSS DLL мають різні пресети. Наприклад, пресет K не був представлений до DLSS версії 310.2. Тому, якщо ви використовуєте DLSS версії 3.7 і встановите пресет на K, він не використовуватиме пресет K, а натомість повернеться до будь-якого пресету, який вирішить використовувати гра.
+    <value>Пресети DLSS зберігаються в самих DLSS DLL у папці встановлення гри, тож різні DLSS DLL мають різні пресети. Наприклад, пресет K з'явився лише в DLSS 310.2. Якщо гра використовує DLSS 3.7, а ви виберете пресет K, він не застосується: гра використає той пресет, який вибере сама.
 
-Те саме стосується глобальних пресетів. Якщо ви виберете пресет K, але ваша гра використовує DLSS версії 3.7, ви не використовуватимете пресет K, а натомість гра повернеться до будь-якого його пресету за замовчуванням.
+Те саме стосується глобальних пресетів: якщо вибрано пресет K, а гра використовує DLSS 3.7, пресет K не застосується й гра повернеться до свого типового пресету.
 
 Щоб перевірити, який пресет використовується, увімкніть екранний індикатор DLSS.</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_OnScreenIndicator" xml:space="preserve">
-    <value>Інформація екранного індикатора</value>
+    <value>Інформація про екранний індикатор</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_Title" xml:space="preserve">
     <value>Інформація про пресет DLSS</value>
   </data>
   <data name="GamePage_DLSSPresetInfo_Tooltip" xml:space="preserve">
-    <value>Встановлення пресету DLSS не гарантує його використання.</value>
+    <value>Вибір пресету DLSS не гарантує, що гра його використовуватиме.</value>
   </data>
   <data name="GamePage_Favorited" xml:space="preserve">
-    <value>В обраних</value>
+    <value>В обраному</value>
   </data>
   <data name="GamePage_History" xml:space="preserve">
     <value>Історія</value>
@@ -284,19 +284,19 @@
     <value>Шлях встановлення</value>
   </data>
   <data name="GamePage_InvalidFileTypeTemplate" xml:space="preserve">
-    <value>"{0}" є недійсним типом файлу</value>
+    <value>Тип файлу "{0}" не підтримується</value>
   </data>
   <data name="GamePage_Launch" xml:space="preserve">
     <value>Запустити</value>
   </data>
   <data name="GamePage_ManuallyAdded_CantBeRemoved" xml:space="preserve">
-    <value>Цю гру не додано вручну і її не можна видалити.</value>
+    <value>Цю гру додано не вручну, тому її не можна вилучити.</value>
   </data>
   <data name="GamePage_ManuallyAdded_RemoveGameTemplate" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити "{0}" з DLSS Swapper? Це не внесе жодних змін у файли DLSS, які вже були замінені.</value>
+    <value>Справді вилучити «{0}» з DLSS Swapper? Уже замінені файли DLSS залишаться без змін.</value>
   </data>
   <data name="GamePage_MultipleDllFound_Notice" xml:space="preserve">
-    <value>Нижче показано кілька знайдених DLL. Ви все ще зможете замінювати та відновлювати DLL як завжди, оскільки ми виконуватимемо ці дії з усіма DLL одночасно. Однак, оскільки ми не знаємо, яка з цих DLL використовується грою, показана версія першої виявленої DLL.</value>
+    <value>Нижче наведено всі знайдені DLL. Замінювати й відновлювати їх можна як зазвичай: ці дії застосовуються до всіх DLL одночасно. Проте невідомо, яку з них використовує гра, тому показано версію першої виявленої DLL.</value>
   </data>
   <data name="GamePage_MultipleDllsFound" xml:space="preserve">
     <value>Знайдено кілька DLL</value>
@@ -305,7 +305,7 @@
     <value>Знайдено кілька {0} DLL</value>
   </data>
   <data name="GamePage_NoDllsFoundError_Message" xml:space="preserve">
-    <value>Будь ласка, перейдіть на сторінку бібліотеки, щоб завантажити нові DLL.</value>
+    <value>Щоб завантажити нові DLL, перейдіть на сторінку «Бібліотека».</value>
   </data>
   <data name="GamePage_NoDllsFoundError_Title" xml:space="preserve">
     <value>DLL не знайдено</value>
@@ -317,16 +317,16 @@
     <value>Ця гра не готова до запуску.</value>
   </data>
   <data name="GamePage_NVAPIError_Admin_Message" xml:space="preserve">
-    <value>NVAPI зіткнувся з помилкою. Докладніша інформація записана до журналу помилок.</value>
+    <value>Сталася помилка NVAPI. Подробиці записано в журнал помилок.</value>
   </data>
   <data name="GamePage_NVAPIError_Message" xml:space="preserve">
-    <value>NVAPI зіткнувся з помилкою. Запуск програми від імені адміністратора може вирішити проблему. Докладніша інформація записана до журналу помилок.</value>
+    <value>Сталася помилка NVAPI. Можливо, допоможе запуск програми від імені адміністратора. Подробиці записано в журнал помилок.</value>
   </data>
   <data name="GamePage_NVAPIError_Title" xml:space="preserve">
     <value>Помилка NVAPI</value>
   </data>
   <data name="GamePage_NVAPIError_Tooltip" xml:space="preserve">
-    <value>NVAPI зіткнувся з помилкою. Натисніть для отримання додаткової інформації.</value>
+    <value>Сталася помилка NVAPI. Натисніть, щоб дізнатися більше.</value>
   </data>
   <data name="GamePage_OpenDllLocation" xml:space="preserve">
     <value>Відкрити розташування DLL</value>
@@ -335,7 +335,7 @@
     <value>Оригінальна DLL</value>
   </data>
   <data name="GamePage_ProcessingPleaseWaitTemplate" xml:space="preserve">
-    <value>{0} все ще обробляється. Будь ласка, зачекайте, поки завантаження завершиться, перш ніж відкривати.</value>
+    <value>{0} ще обробляється. Зачекайте, доки завершиться завантаження, і тоді відкрийте гру.</value>
   </data>
   <data name="GamePage_ResetAll" xml:space="preserve">
     <value>Скинути все</value>
@@ -350,13 +350,121 @@
     <value>Змінна storageFile має значення null</value>
   </data>
   <data name="GamePage_UnableToChangePreset" xml:space="preserve">
-    <value>Не вдалося змінити пресет. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдається змінити пресет. Подробиці — у журналі помилок.</value>
   </data>
   <data name="GamePage_YouMayOnlyDragOneFileCover" xml:space="preserve">
-    <value>Можна перетягнути лише один файл для обкладинки</value>
+    <value>Для обкладинки можна перетягнути лише один файл</value>
   </data>
   <data name="GamesPage_AddGame" xml:space="preserve">
     <value>Додати гру</value>
+  </data>
+  <data name="GamesPage_Batch_ApplyingTemplate" xml:space="preserve">
+    <value>Застосування… ({0} з {1})</value>
+  </data>
+  <data name="GamesPage_Batch_ColumnHeader_Preset" xml:space="preserve">
+    <value>Пресет</value>
+  </data>
+  <data name="GamesPage_Batch_ColumnHeader_Version" xml:space="preserve">
+    <value>Версія</value>
+  </data>
+  <data name="GamesPage_Batch_DllLabelTemplate" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="GamesPage_Batch_DownloadFailedTemplate" xml:space="preserve">
+    <value>Не вдалося завантажити {0}. Жодну гру не змінено.</value>
+  </data>
+  <data name="GamesPage_Batch_DownloadingTemplate" xml:space="preserve">
+    <value>Завантаження {0}…</value>
+  </data>
+  <data name="GamesPage_Batch_Error_Generic" xml:space="preserve">
+    <value>Не вдалося (зміни могли застосуватися частково — перевірте цю гру)</value>
+  </data>
+  <data name="GamesPage_Batch_Error_OrphanBackup" xml:space="preserve">
+    <value>Для резервної копії DLL немає відповідного файлу гри (відновіть файли гри вручну)</value>
+  </data>
+  <data name="GamesPage_Batch_Error_PossiblyPartialTemplate" xml:space="preserve">
+    <value>{0} (зміни могли застосуватися частково — перевірте цю гру)</value>
+  </data>
+  <data name="GamesPage_Batch_Group_DLSS" xml:space="preserve">
+    <value>DLSS</value>
+  </data>
+  <data name="GamesPage_Batch_Group_FSR" xml:space="preserve">
+    <value>FSR</value>
+  </data>
+  <data name="GamesPage_Batch_Group_XeSS" xml:space="preserve">
+    <value>XeSS</value>
+  </data>
+  <data name="GamesPage_Batch_NeedsAdminTemplate" xml:space="preserve">
+    <value>Ігор, для яких потрібно запустити DLSS Swapper від імені адміністратора: {0}</value>
+  </data>
+  <data name="GamesPage_Batch_NoChange" xml:space="preserve">
+    <value>Не змінювати</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_Skipped_NoAsset" xml:space="preserve">
+    <value>У грі немає цієї DLL</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_Skipped_NoProfile" xml:space="preserve">
+    <value>Для цієї гри не знайдено профілю драйвера NVIDIA</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_Skipped_Unsupported" xml:space="preserve">
+    <value>Пресети NVIDIA недоступні</value>
+  </data>
+  <data name="GamesPage_Batch_Preset_UnsupportedMessage" xml:space="preserve">
+    <value>Пресети недоступні: у системі не виявлено підтримуваного драйвера NVIDIA.</value>
+  </data>
+  <data name="GamesPage_Batch_PresetForTypeTemplate" xml:space="preserve">
+    <value>Пресет {0}</value>
+  </data>
+  <data name="GamesPage_Batch_PresetLabelTemplate" xml:space="preserve">
+    <value>Пресет {0} → {1}</value>
+  </data>
+  <data name="GamesPage_Batch_RestoreLabelTemplate" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_AlreadyOriginal" xml:space="preserve">
+    <value>Гра вже використовує оригінальну DLL</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_Incompatible" xml:space="preserve">
+    <value>Несумісне покоління DLSS</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_MixedGenerations" xml:space="preserve">
+    <value>Гра використовує DLL різних поколінь DLSS</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_NoAsset" xml:space="preserve">
+    <value>Гра не використовує DLL цього типу</value>
+  </data>
+  <data name="GamesPage_Batch_Skipped_Processing" xml:space="preserve">
+    <value>Гра зараз обробляється</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_Errors" xml:space="preserve">
+    <value>Помилок:</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_NotApplicableTemplate" xml:space="preserve">
+    <value>Пропущено змін: {0}. Вони не стосуються гри або не потрібні.</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_Skipped" xml:space="preserve">
+    <value>Пропущено:</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_Swapped" xml:space="preserve">
+    <value>Застосовано:</value>
+  </data>
+  <data name="GamesPage_Batch_Summary_SwappedTemplate" xml:space="preserve">
+    <value>{0} (ігор: {1})</value>
+  </data>
+  <data name="GamesPage_Batch_SummaryTitle" xml:space="preserve">
+    <value>Підсумок масової заміни</value>
+  </data>
+  <data name="GamesPage_Batch_Title" xml:space="preserve">
+    <value>Застосувати DLL до вибраних ігор</value>
+  </data>
+  <data name="GamesPage_Batch_VersionForTypeTemplate" xml:space="preserve">
+    <value>Версія {0}</value>
+  </data>
+  <data name="GamesPage_Batch_WaitingForDownload" xml:space="preserve">
+    <value>Очікування завершення поточного завантаження…</value>
+  </data>
+  <data name="GamesPage_BulkSwap" xml:space="preserve">
+    <value>Масова заміна</value>
   </data>
   <data name="GamesPage_GroupGamesFromTheSameLibraryTogether" xml:space="preserve">
     <value>Групувати ігри з однієї бібліотеки</value>
@@ -365,13 +473,13 @@
     <value>Групування</value>
   </data>
   <data name="GamesPage_HideGamesWithNoSwappableItems" xml:space="preserve">
-    <value>Приховати ігри без елементів, які можна замінити</value>
+    <value>Приховувати ігри без елементів для заміни</value>
   </data>
   <data name="GamesPage_ManuallyAdding_AddCoverErrorSingleFile" xml:space="preserve">
-    <value>Ви можете перетягнути лише один файл для обкладинки</value>
+    <value>Для обкладинки можна перетягнути лише один файл</value>
   </data>
   <data name="GamesPage_ManuallyAdding_AnotherNoteTitle" xml:space="preserve">
-    <value>Ще одна примітка для ігор, доданих вручну</value>
+    <value>Ще одна примітка щодо додавання ігор вручну</value>
   </data>
   <data name="GamesPage_ManuallyAdding_CouldntAddError" xml:space="preserve">
     <value>Виникла проблема, через яку наразі не вдалося додати вашу гру. Будь ласка, повідомте про це.</value>
@@ -380,36 +488,36 @@
     <value>Помилка додавання гри</value>
   </data>
   <data name="GamesPage_ManuallyAdding_InfoHtml" xml:space="preserve">
-    <value>Ви повинні вибрати каталог &lt;i&gt;гри&lt;/i&gt;, а не каталог &lt;i&gt;ігор&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;Наприклад, якщо у вас є гра за адресою:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame\&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви повинні вибрати каталог &lt;b&gt;MyFavGame&lt;/b&gt;, а не каталог &lt;b&gt;MyGamesFolder&lt;/b&gt;.</value>
+    <value>Виберіть папку &lt;i&gt;гри&lt;/i&gt;, а не папку &lt;i&gt;ігор&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;Наприклад, якщо гру встановлено тут:&lt;br/&gt;&lt;b&gt;C:\Program Files\MyGamesFolder\MyFavGame\&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Виберіть папку &lt;b&gt;MyFavGame&lt;/b&gt;, а не &lt;b&gt;MyGamesFolder&lt;/b&gt;.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteMessage" xml:space="preserve">
-    <value>DLSS Swapper має автоматично знаходити ігри з ваших встановлених бібліотек ігор. Якщо вашої гри немає у списку, можливо, цьому заважають деякі налаштування. Будь ласка, перевірте:
+    <value>DLSS Swapper має автоматично знаходити ігри у встановлених бібліотеках ігор. Якщо вашої гри немає у списку, можливо, цьому заважають деякі налаштування. Перевірте:
 
-- Фільтр списку ігор не встановлено на "Приховати ігри без елементів, які можна замінити"
-- У налаштуваннях увімкнено певну бібліотеку ігор
+- у фільтрі списку ігор не ввімкнено «Приховувати ігри без елементів для заміни»;
+- у налаштуваннях увімкнено потрібну бібліотеку ігор.
 
-Якщо ви перевірили ці пункти, а ваша гра все ще не відображається, можливо, це помилка. Ми були б вдячні, якби ви повідомили про проблему в нашому репозиторії GitHub, щоб ми могли виправити її та покращити виявлення ваших ігор у майбутньому.</value>
+Якщо все це перевірено, а гра досі не з'являється, можливо, це помилка. Ми будемо вдячні, якщо ви повідомите про проблему в нашому репозиторії на GitHub: так ми зможемо її виправити й надалі краще знаходити ваші ігри.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_NoteTitle" xml:space="preserve">
-    <value>Примітка для ігор, доданих вручну</value>
+    <value>Примітка щодо додавання ігор вручну</value>
   </data>
   <data name="GamesPage_ManuallyAdding_PathExistsTemplate" xml:space="preserve">
-    <value>Шлях встановлення "{0}" вже існує та не може бути доданий знову.</value>
+    <value>Шлях встановлення "{0}" уже додано, повторно додати його не можна.</value>
   </data>
   <data name="GamesPage_ManuallyAdding_SelectGameFolder" xml:space="preserve">
     <value>Виберіть папку з грою</value>
   </data>
   <data name="GamesPage_ManuallyAdding_TopLevelDirectoryNotSupported" xml:space="preserve">
-    <value>Додавання каталогу верхнього рівня не підтримується. Будь ласка, додайте кореневий каталог вашої гри.</value>
+    <value>Додавання папки верхнього рівня не підтримується. Додайте кореневу папку гри.</value>
   </data>
   <data name="GamesPage_NewDlls" xml:space="preserve">
     <value>Нові DLL</value>
   </data>
   <data name="GamesPage_NewDlls_CreateNewGitHubIssue" xml:space="preserve">
-    <value>Створіть нову проблему на GitHub</value>
+    <value>Повідомити про проблему на GitHub</value>
   </data>
   <data name="GamesPage_NewDlls_DiscoveredHelpUs" xml:space="preserve">
-    <value>Під час завантаження ваших ігор було виявлено деякі нові DLL, яких немає в маніфесті DLSS Swapper.</value>
+    <value>Під час сканування ігор виявлено нові DLL, яких немає в маніфесті DLSS Swapper.</value>
   </data>
   <data name="GamesPage_NewDlls_GitHubAccountRequired" xml:space="preserve">
     <value>(потрібен обліковий запис GitHub)</value>
@@ -418,10 +526,10 @@
     <value>Якщо кнопка не працює, спробуйте тут,</value>
   </data>
   <data name="GamesPage_NewDlls_StepFourSubmitYourIssue" xml:space="preserve">
-    <value>Крок 4: Надішліть свою проблему</value>
+    <value>Крок 4: Надішліть повідомлення</value>
   </data>
   <data name="GamesPage_NewDlls_StepOneCreateNewIssue" xml:space="preserve">
-    <value>Крок 1: Створіть нову проблему</value>
+    <value>Крок 1: Створіть повідомлення про проблему</value>
   </data>
   <data name="GamesPage_NewDlls_StepThreeCopyBody" xml:space="preserve">
     <value>Крок 3: Скопіюйте текст</value>
@@ -433,7 +541,7 @@
     <value>Дякуємо за допомогу!</value>
   </data>
   <data name="GamesPage_NewDlls_YouDoNotHaveToSubmitDllAutoTrack" xml:space="preserve">
-    <value>Вам не потрібно надсилати DLL-файли. Ми знайдемо їх на основі наданої інформації.</value>
+    <value>Надсилати самі DLL не потрібно: ми знайдемо їх за наданою інформацією.</value>
   </data>
   <data name="GamesPage_NewDllsFound" xml:space="preserve">
     <value>Знайдено нові DLL</value>
@@ -441,8 +549,23 @@
   <data name="GamesPage_ReloadingGame" xml:space="preserve">
     <value>Перезавантаження гри</value>
   </data>
+  <data name="GamesPage_SelectionMode_Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="GamesPage_SelectionMode_CountTemplate" xml:space="preserve">
+    <value>Вибрано: {0}</value>
+  </data>
+  <data name="GamesPage_SelectionMode_SelectAll" xml:space="preserve">
+    <value>Вибрати все</value>
+  </data>
+  <data name="GamesPage_SelectionMode_SelectDlls" xml:space="preserve">
+    <value>Вибрати DLL</value>
+  </data>
+  <data name="GamesPage_SelectionMode_SelectNone" xml:space="preserve">
+    <value>Зняти вибір</value>
+  </data>
   <data name="GamesPage_ShowHiddenGamesText" xml:space="preserve">
-    <value>Показати приховані ігри (за замовчуванням вимкнено під час запуску)</value>
+    <value>Показувати приховані ігри (після запуску програми типово вимкнено)</value>
   </data>
   <data name="GamesPage_Title" xml:space="preserve">
     <value>Ігри</value>
@@ -469,7 +592,7 @@
     <value>Закрити</value>
   </data>
   <data name="General_Copy" xml:space="preserve">
-    <value>Скопіювати</value>
+    <value>Копіювати</value>
   </data>
   <data name="General_Delete" xml:space="preserve">
     <value>Видалити</value>
@@ -490,7 +613,7 @@
     <value>Повідомлення про помилку</value>
   </data>
   <data name="General_Export" xml:space="preserve">
-    <value>Експорт</value>
+    <value>Експортувати</value>
   </data>
   <data name="General_ExportAll" xml:space="preserve">
     <value>Експортувати все</value>
@@ -511,10 +634,10 @@
     <value>Приховано</value>
   </data>
   <data name="General_Import" xml:space="preserve">
-    <value>Імпорт</value>
+    <value>Імпортувати</value>
   </data>
   <data name="General_Load" xml:space="preserve">
-    <value>Завантажити</value>
+    <value>Відкрити</value>
   </data>
   <data name="General_Loading" xml:space="preserve">
     <value>Завантаження</value>
@@ -536,6 +659,9 @@
   </data>
   <data name="General_Name_DLSSD_Preset" xml:space="preserve">
     <value>Пресет DLSS RR</value>
+  </data>
+  <data name="General_Name_DLSSG_Preset" xml:space="preserve">
+    <value>Пресет DLSS FG</value>
   </data>
   <data name="General_Name_FSR_31_DX12" xml:space="preserve">
     <value>FSR 3.1 DirectX 12</value>
@@ -577,7 +703,7 @@
     <value>Відкрити папку</value>
   </data>
   <data name="General_OpenLogsDirectory" xml:space="preserve">
-    <value>Відкрити каталог журналів</value>
+    <value>Відкрити папку журналів</value>
   </data>
   <data name="General_Optional" xml:space="preserve">
     <value>(необов'язково)</value>
@@ -589,13 +715,13 @@
     <value>Опублікувати</value>
   </data>
   <data name="General_Refresh" xml:space="preserve">
-    <value>Оновити</value>
+    <value>Оновити список</value>
   </data>
   <data name="General_Reload" xml:space="preserve">
     <value>Перезавантажити</value>
   </data>
   <data name="General_Remove" xml:space="preserve">
-    <value>Видалити</value>
+    <value>Вилучити</value>
   </data>
   <data name="General_ReportIssue" xml:space="preserve">
     <value>Повідомити про проблему</value>
@@ -606,11 +732,17 @@
   <data name="General_Search" xml:space="preserve">
     <value>Пошук</value>
   </data>
+  <data name="General_Size" xml:space="preserve">
+    <value>Розмір</value>
+  </data>
   <data name="General_Sorry" xml:space="preserve">
     <value>Вибачте</value>
   </data>
+  <data name="General_Status" xml:space="preserve">
+    <value>Стан</value>
+  </data>
   <data name="General_Success" xml:space="preserve">
-    <value>Успіх</value>
+    <value>Успішно</value>
   </data>
   <data name="General_Swap" xml:space="preserve">
     <value>Замінити</value>
@@ -630,20 +762,50 @@
   <data name="General_Yes" xml:space="preserve">
     <value>Так</value>
   </data>
+  <data name="GitHubUpdater_CouldNotRunInstaller" xml:space="preserve">
+    <value>Наразі не вдалося запустити інсталятор. Спробуйте пізніше або встановіть оновлення вручну.</value>
+  </data>
   <data name="GitHubUpdater_CurrentVersionIsActualTemplate" xml:space="preserve">
     <value>У вас зараз встановлено {0}.</value>
   </data>
   <data name="GitHubUpdater_DlssSwapperUpdated" xml:space="preserve">
     <value>DLSS Swapper щойно оновився</value>
   </data>
+  <data name="GitHubUpdater_DownloadComplete_Title" xml:space="preserve">
+    <value>Завантаження завершено</value>
+  </data>
+  <data name="GitHubUpdater_DownloadingUpdate_Title" xml:space="preserve">
+    <value>Завантаження оновлення</value>
+  </data>
+  <data name="GitHubUpdater_DownloadProgress" xml:space="preserve">
+    <value>Прогрес</value>
+  </data>
+  <data name="GitHubUpdater_Install" xml:space="preserve">
+    <value>Встановити</value>
+  </data>
   <data name="GitHubUpdater_UpdateAvailable" xml:space="preserve">
     <value>Доступне оновлення</value>
+  </data>
+  <data name="GitHubUpdater_UpdateDownloadFailed" xml:space="preserve">
+    <value>Не вдалося завантажити оновлення.</value>
+  </data>
+  <data name="GitHubUpdater_UpdateReadyToInstall" xml:space="preserve">
+    <value>Оновлення готове до встановлення.</value>
+  </data>
+  <data name="GitHubUpdater_Updating_Title" xml:space="preserve">
+    <value>Оновлення</value>
+  </data>
+  <data name="GitHubUpdater_ViewUpdate" xml:space="preserve">
+    <value>Переглянути оновлення</value>
   </data>
   <data name="LibraryPage_AlreadyDownloaded" xml:space="preserve">
     <value>Вже завантажено.</value>
   </data>
+  <data name="LibraryPage_CouldNotImportFromDriver" xml:space="preserve">
+    <value>Не вдалося знайти в драйвері DLL для імпорту</value>
+  </data>
   <data name="LibraryPage_CouldNotLoadImportedDlls" xml:space="preserve">
-    <value>Не вдалося завантажити імпортовані DLL</value>
+    <value>Не вдалося прочитати імпортовані DLL</value>
   </data>
   <data name="LibraryPage_CouldntDownload" xml:space="preserve">
     <value>Наразі не вдалося завантажити.</value>
@@ -678,23 +840,41 @@
   <data name="LibraryPage_DllRecordInfo_Label" xml:space="preserve">
     <value>Мітка</value>
   </data>
+  <data name="LibraryPage_DownloadedCount" xml:space="preserve">
+    <value>Завантажено: </value>
+  </data>
+  <data name="LibraryPage_DownloadFromNVIDIA" xml:space="preserve">
+    <value>Завантаження з NVIDIA</value>
+  </data>
   <data name="LibraryPage_DownloadLatest" xml:space="preserve">
     <value>Завантажити останню версію</value>
   </data>
   <data name="LibraryPage_DownloadsStarted_Message" xml:space="preserve">
-    <value>Розпочато {0} нових завантажень.</value>
+    <value>Розпочато нових завантажень: {0}.</value>
   </data>
   <data name="LibraryPage_DownloadsStarted_Title" xml:space="preserve">
     <value>Завантаження розпочато</value>
   </data>
+  <data name="LibraryPage_Error_NVIDIA_Downloading" xml:space="preserve">
+    <value>Не вдається отримати список файлів із серверів NVIDIA. Спробуйте пізніше або перевірте, чи є оновлення DLSS Swapper.</value>
+  </data>
+  <data name="LibraryPage_Error_NVIDIA_Importing" xml:space="preserve">
+    <value>Не вдається імпортувати із серверів NVIDIA. Спробуйте пізніше або перевірте, чи є оновлення DLSS Swapper.</value>
+  </data>
   <data name="LibraryPage_ExportedDLLs" xml:space="preserve">
-    <value>Експортовані DLL:</value>
+    <value>Експортовано DLL: </value>
   </data>
   <data name="LibraryPage_ExportedDLLsCount_Message" xml:space="preserve">
     <value>Експортовано {0} DLL.</value>
   </data>
   <data name="LibraryPage_ExportedDllTemplate" xml:space="preserve">
     <value>Експортовано DLL {0}.</value>
+  </data>
+  <data name="LibraryPage_Exporting" xml:space="preserve">
+    <value>Експорт</value>
+  </data>
+  <data name="LibraryPage_FetchingFileList" xml:space="preserve">
+    <value>Отримання списку файлів</value>
   </data>
   <data name="LibraryPage_FileNotFound" xml:space="preserve">
     <value>Файл не знайдено.</value>
@@ -703,7 +883,22 @@
     <value>Завершено</value>
   </data>
   <data name="LibraryPage_ImportedAsExistingRecord" xml:space="preserve">
-    <value>Імпортовано як існуючий запис DLL.</value>
+    <value>Імпортовано як наявний запис DLL.</value>
+  </data>
+  <data name="LibraryPage_ImportedDLLs" xml:space="preserve">
+    <value>Імпортовано DLL: </value>
+  </data>
+  <data name="LibraryPage_ImportFrom_DownloadFromServer" xml:space="preserve">
+    <value>Завантажити із сервера</value>
+  </data>
+  <data name="LibraryPage_ImportFrom_Driver" xml:space="preserve">
+    <value>З драйвера</value>
+  </data>
+  <data name="LibraryPage_ImportFrom_LocalFiles" xml:space="preserve">
+    <value>З локальних файлів</value>
+  </data>
+  <data name="LibraryPage_ImportFromNVIDIADriver" xml:space="preserve">
+    <value>Імпорт із драйвера NVIDIA</value>
   </data>
   <data name="LibraryPage_Importing" xml:space="preserve">
     <value>Імпорт</value>
@@ -711,15 +906,15 @@
   <data name="LibraryPage_MaliciousDllsInfo" xml:space="preserve">
     <value>Заміна DLL на вашому комп'ютері може бути небезпечною.
 
-Встановлення шкідливої DLL в грі таке ж небезпечне, як і запуск Linking_park_-_nUmB_mp3.exe, який ви щойно завантажили з LimeWire.
+Додати в гру шкідливу DLL так само небезпечно, як запустити Linking_park_-_nUmB_mp3.exe, який ви щойно завантажили з LimeWire.
 
-Імпортуйте DLL лише з джерел, яким ви довіряєте.</value>
+Імпортуйте DLL лише з джерел, яким довіряєте.</value>
   </data>
   <data name="LibraryPage_NoDLLsForExport_Message" xml:space="preserve">
     <value>Не знайдено DLL для експорту.</value>
   </data>
   <data name="LibraryPage_NoDllsToExport" xml:space="preserve">
-    <value>У вас немає DLL-записів для експорту.</value>
+    <value>Немає записів DLL для експорту.</value>
   </data>
   <data name="LibraryPage_NoNewDLLs_Message" xml:space="preserve">
     <value>Немає нових DLL для завантаження.</value>
@@ -728,7 +923,10 @@
     <value>Немає нових DLL</value>
   </data>
   <data name="LibraryPage_ProcessedDlls" xml:space="preserve">
-    <value>Оброблені DLL:</value>
+    <value>Оброблено DLL: </value>
+  </data>
+  <data name="LibraryPage_ProgressPercent" xml:space="preserve">
+    <value>Прогрес: </value>
   </data>
   <data name="LibraryPage_Title" xml:space="preserve">
     <value>Бібліотека</value>
@@ -737,7 +935,7 @@
     <value>Не вдається видалити запис {0}.</value>
   </data>
   <data name="LibraryPage_UnableToUpdateDllRecord" xml:space="preserve">
-    <value>Не вдається оновити DLL-записи.</value>
+    <value>Не вдається оновити записи DLL.</value>
   </data>
   <data name="LibraryPage_ZipDidNotContainAnyDlls" xml:space="preserve">
     <value>Архів не містив жодних DLL.</value>
@@ -752,23 +950,26 @@
     <value>DLSS Swapper буде закрито</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_GitHubIssues" xml:space="preserve">
-    <value>Проблеми GitHub</value>
+    <value>Повідомити на GitHub</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_Message" xml:space="preserve">
-    <value>Нам не вдалося завантажити manifest.json з вашого комп’ютера або з Інтернету.
+    <value>Не вдалося завантажити manifest.json ні з вашого комп'ютера, ні з Інтернету.
 
-Якщо це повторюється, будь ласка, повідомте про це в нашому трекері проблем на GitHub.</value>
+Якщо це повторюватиметься, будь ласка, повідомте про проблему на GitHub.</value>
   </data>
   <data name="MainWindow_ManifestCouldNotBeLoaded_UpdateManifest" xml:space="preserve">
     <value>Оновити маніфест</value>
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Message" xml:space="preserve">
-    <value>Хоча заміну версій DLSS не слід вважати шахрайством, деякі античіт-системи можуть бути незадоволені вами, якщо файли у вашому каталозі гри не відповідають тим, з якими розповсюджувалася гра.
+    <value>Хоча заміну версій DLSS не слід вважати шахрайством, деякі античіт-системи можуть поставитися до цього з підозрою, якщо файли в папці гри відрізняються від тих, з якими гру поширювали.
 
-Через це ми рекомендуємо бути обережними в багатокористувацьких іграх.</value>
+Тому радимо бути обережними в багатокористувацьких іграх.</value>
   </data>
   <data name="MainWindow_NoteForMultiplayerGames_Title" xml:space="preserve">
-    <value>Примітка для багатокористувацьких ігор</value>
+    <value>Примітка щодо багатокористувацьких ігор</value>
+  </data>
+  <data name="MainWindow_UpdateAvailableBannerTitle" xml:space="preserve">
+    <value>Доступна нова версія:</value>
   </data>
   <data name="NetworkTesterPage_BrowserTesterStillDoesNotWork" xml:space="preserve">
     <value>Все ще не працює</value>
@@ -789,7 +990,7 @@
     <value>Створити звіт про помилку</value>
   </data>
   <data name="NetworkTesterPage_CustomUserAgentTest" xml:space="preserve">
-    <value>Тест користувацького агента</value>
+    <value>Тест власного агента користувача</value>
   </data>
   <data name="NetworkTesterPage_DiagnosticsTest10Title" xml:space="preserve">
     <value>Завантаження DLSS Swapper DLL у DLSS Swapper за допомогою власного агента користувача</value>
@@ -813,7 +1014,7 @@
     <value>Завантаження обкладинки гри зі Steam</value>
   </data>
   <data name="NetworkTesterPage_DiagnosticsTest6Title" xml:space="preserve">
-    <value>Завантаження обкладинки гри з Epic Game Store</value>
+    <value>Завантаження обкладинки гри з Epic Games Store</value>
   </data>
   <data name="NetworkTesterPage_DiagnosticsTest7Title" xml:space="preserve">
     <value>Завантаження обкладинки гри з файлового сервера DLSS Swapper</value>
@@ -828,7 +1029,7 @@
     <value>Відкрити у браузері</value>
   </data>
   <data name="NetworkTesterPage_OpenInBrowserInfo" xml:space="preserve">
-    <value>Натисніть кнопку «Відкрити у браузері» або скопіюйте та вставте наступне посилання у ваш браузер. Чи завантажується файл у вашому браузері?</value>
+    <value>Натисніть кнопку «Відкрити у браузері» або скопіюйте посилання нижче й вставте його в браузер. Чи почалося завантаження файлу?</value>
   </data>
   <data name="NetworkTesterPage_Results" xml:space="preserve">
     <value>Результати</value>
@@ -841,6 +1042,27 @@
   </data>
   <data name="NetworkTesterPage_WindowTitle" xml:space="preserve">
     <value>Мережевий тестер</value>
+  </data>
+  <data name="ProxySettings_Password" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="ProxySettings_Server" xml:space="preserve">
+    <value>Сервер</value>
+  </data>
+  <data name="ProxySettings_ServerPrefixWarning" xml:space="preserve">
+    <value>Переконайтеся, що адресу проксі-сервера введено правильно і вона починається з http:// або https://</value>
+  </data>
+  <data name="ProxySettings_UseAuthentication" xml:space="preserve">
+    <value>Використовувати автентифікацію</value>
+  </data>
+  <data name="ProxySettings_UseProxySettings" xml:space="preserve">
+    <value>Використовувати проксі-сервер</value>
+  </data>
+  <data name="ProxySettings_Username" xml:space="preserve">
+    <value>Ім'я користувача</value>
+  </data>
+  <data name="ProxySettings_WarningMessage" xml:space="preserve">
+    <value>Щоб налаштування проксі залишалися захищеними, вони зберігаються в диспетчері облікових даних Windows. Через це «портативна» версія програми втрачає портативність.</value>
   </data>
   <data name="SettingsPage_About" xml:space="preserve">
     <value>Про програму</value>
@@ -855,10 +1077,10 @@
     <value>SDK іноді випускає налагоджувальні DLL, які дозволяють відображати додаткову інформацію на екрані.</value>
   </data>
   <data name="SettingsPage_AllowUntrustedInfo" xml:space="preserve">
-    <value>Перед перенесенням у папку гри DLL перевіряються на довіру до них у Windows шляхом перевірки підпису. Якщо DLL не проходить перевірку підпису, вона не використовуватиметься. Рекомендується вимкнути цю опцію.</value>
+    <value>Перед заміною DLL у папці гри DLSS Swapper перевіряє її цифровий підпис, щоб з'ясувати, чи довіряє їй Windows. DLL, яка не пройшла перевірку, не використовується. Радимо залишити цей параметр вимкненим.</value>
   </data>
   <data name="SettingsPage_AppliesOnlyToDllPickerNotLibrary" xml:space="preserve">
-    <value>Це стосується лише засобу вибору DLL, а не сторінки бібліотеки.</value>
+    <value>Це стосується лише засобу вибору DLL, а не сторінки «Бібліотека».</value>
   </data>
   <data name="SettingsPage_BuildCommit" xml:space="preserve">
     <value>Коміт збірки</value>
@@ -870,7 +1092,7 @@
     <value>Не вдалося відкрити файл журналу безпосередньо з DLSS Swapper. Спробуйте відкрити його вручну.</value>
   </data>
   <data name="SettingsPage_DeleteIgnoredPathMessage" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити ігнорований шлях {0}?</value>
+    <value>Справді видалити ігнорований шлях {0}?</value>
   </data>
   <data name="SettingsPage_DeleteIgnoredPathTitle" xml:space="preserve">
     <value>Видалити ігнорований шлях</value>
@@ -888,19 +1110,25 @@
     <value>Увімкнено для всіх DLSS DLL</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_IndicatorEnabledForDebugDlssDllOnly" xml:space="preserve">
-    <value>Увімкнено для налагоджувальних DLSS DLL</value>
+    <value>Увімкнено лише для налагоджувальних DLSS DLL</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_ShowOnScreenIndicator" xml:space="preserve">
-    <value>Показати екранний індикатор</value>
+    <value>Показувати екранний індикатор</value>
   </data>
   <data name="SettingsPage_DLSSDeveloperOptions_VerboseLogging" xml:space="preserve">
     <value>Детальне ведення журналу</value>
+  </data>
+  <data name="SettingsPage_DLSSDOptions_GlobalPreset" xml:space="preserve">
+    <value>Глобальний пресет Ray Reconstruction</value>
+  </data>
+  <data name="SettingsPage_DLSSGOptions_GlobalPreset" xml:space="preserve">
+    <value>Глобальний пресет Frame Generation</value>
   </data>
   <data name="SettingsPage_DLSSOptions" xml:space="preserve">
     <value>Параметри DLSS</value>
   </data>
   <data name="SettingsPage_DLSSOptions_GlobalPreset" xml:space="preserve">
-    <value>Глобальний пресет</value>
+    <value>Глобальний пресет Super Resolution</value>
   </data>
   <data name="SettingsPage_GameLibraries" xml:space="preserve">
     <value>Бібліотеки ігор</value>
@@ -912,7 +1140,7 @@
     <value>Залишити відгук</value>
   </data>
   <data name="SettingsPage_GiveFeedbackInfo" xml:space="preserve">
-    <value>Ви можете запропонувати функцію або повідомити про проблему DLSS Swapper</value>
+    <value>Запропонувати функцію або повідомити про проблему можна тут:</value>
   </data>
   <data name="SettingsPage_IgnoredPaths" xml:space="preserve">
     <value>Ігноровані шляхи</value>
@@ -947,6 +1175,9 @@
   <data name="SettingsPage_Logging_Warning" xml:space="preserve">
     <value>Попередження</value>
   </data>
+  <data name="SettingsPage_Networking" xml:space="preserve">
+    <value>Мережа</value>
+  </data>
   <data name="SettingsPage_NoNewUpdatesAvailable" xml:space="preserve">
     <value>Нових оновлень немає.</value>
   </data>
@@ -960,13 +1191,16 @@
     <value>Мережевий тестер</value>
   </data>
   <data name="SettingsPage_OpenTranslationToolbox" xml:space="preserve">
-    <value>Відкрити інструментарій перекладу</value>
+    <value>Відкрити інструменти перекладу</value>
   </data>
   <data name="SettingsPage_PathAlreadyIgnored" xml:space="preserve">
     <value>Шлях {0} вже ігнорується.</value>
   </data>
+  <data name="SettingsPage_ProxySettings" xml:space="preserve">
+    <value>Налаштування проксі</value>
+  </data>
   <data name="SettingsPage_SettingsAllowUntrusted" xml:space="preserve">
-    <value>Дозволити ненадійні</value>
+    <value>Дозволити недовірені DLL</value>
   </data>
   <data name="SettingsPage_SettingsCheckForUpdates" xml:space="preserve">
     <value>Перевірити наявність оновлень</value>
@@ -993,10 +1227,10 @@
     <value>Усунення несправностей</value>
   </data>
   <data name="SettingsPage_YourCurrentLogFile" xml:space="preserve">
-    <value>Ваш поточний файл журналу</value>
+    <value>Поточний файл журналу: </value>
   </data>
   <data name="TranslationToolboxPage_AdminError" xml:space="preserve">
-    <value>Ви не можете використовувати інструмент перекладу, поки він працює від імені адміністратора. Будь ласка, перезапустіть програму.</value>
+    <value>Інструменти перекладу недоступні, коли програму запущено від імені адміністратора. Перезапустіть програму.</value>
   </data>
   <data name="TranslationToolboxPage_Comment" xml:space="preserve">
     <value>Коментар</value>
@@ -1008,10 +1242,10 @@
     <value>Ключ</value>
   </data>
   <data name="TranslationToolboxPage_LoadExistingTranslation" xml:space="preserve">
-    <value>Завантажити існуючий</value>
+    <value>Відкрити наявний</value>
   </data>
   <data name="TranslationToolboxPage_LoadFailedMessage" xml:space="preserve">
-    <value>Не вдалося завантажити переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдалося відкрити переклад. Подробиці — у журналі помилок.</value>
   </data>
   <data name="TranslationToolboxPage_NewTranslation" xml:space="preserve">
     <value>Новий переклад</value>
@@ -1026,7 +1260,7 @@
     <value>Недійсний файл перекладу DLSS Swapper.</value>
   </data>
   <data name="TranslationToolboxPage_PublishFailedMessage" xml:space="preserve">
-    <value>Не вдалося опублікувати переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдалося опублікувати переклад. Подробиці — у журналі помилок.</value>
   </data>
   <data name="TranslationToolboxPage_ReloadApp" xml:space="preserve">
     <value>Перезавантажити програму</value>
@@ -1035,16 +1269,16 @@
     <value>Скинути та продовжити</value>
   </data>
   <data name="TranslationToolboxPage_ResetProgressMessage" xml:space="preserve">
-    <value>Це скине ваш поточний прогрес перекладу. Ви впевнені, що хочете продовжити?</value>
+    <value>Поточний прогрес перекладу буде скинуто. Продовжити?</value>
   </data>
   <data name="TranslationToolboxPage_ResetProgressTitle" xml:space="preserve">
     <value>Скинути прогрес і продовжити?</value>
   </data>
   <data name="TranslationToolboxPage_SaveFailedMessage" xml:space="preserve">
-    <value>Не вдалося зберегти переклад. Перегляньте журнал помилок для отримання додаткової інформації.</value>
+    <value>Не вдалося зберегти переклад. Подробиці — у журналі помилок.</value>
   </data>
   <data name="TranslationToolboxPage_SelectLanguageToLoad" xml:space="preserve">
-    <value>Виберіть мову для завантаження</value>
+    <value>Виберіть мову, яку потрібно відкрити</value>
   </data>
   <data name="TranslationToolboxPage_SourceLanguage" xml:space="preserve">
     <value>Вихідна мова</value>
@@ -1056,7 +1290,7 @@
     <value>Посібник з перекладу</value>
   </data>
   <data name="TranslationToolboxPage_TranslationGuideMessage" xml:space="preserve">
-    <value>Ваш переклад створено. Будь ласка, ознайомтеся з посібником з перекладу DLSS Swapper, щоб дізнатися, що робити далі з {0}.</value>
+    <value>Переклад створено. Що робити далі з файлом {0}, читайте в посібнику з перекладу DLSS Swapper.</value>
   </data>
   <data name="TranslationToolboxPage_TranslationProgress" xml:space="preserve">
     <value>Прогрес перекладу</value>

@@ -15,7 +15,7 @@ jobs:
         run: |
 
           $packageId = "beeradmoore.dlss-swapper"
-          $gitToken = "${{ secrets.WINGET_PAT }}"
+          $env:WINGET_CREATE_GITHUB_TOKEN = "${{ secrets.WINGET_PAT }}"
 
           # Fetching latest release from GitHub
           $github = Invoke-RestMethod -uri "https://api.github.com/repos/beeradmoore/dlss-swapper/releases"
@@ -25,4 +25,4 @@ jobs:
 
           # Update package using wingetcreate
           Invoke-WebRequest https://aka.ms/wingetcreate/latest -OutFile wingetcreate.exe
-          .\wingetcreate.exe update $packageId --version $packageVersion --urls "$installerUrl|x64" --submit --token $gitToken
+          .\wingetcreate.exe update $packageId --version $packageVersion --urls "$installerUrl|x64" --submit

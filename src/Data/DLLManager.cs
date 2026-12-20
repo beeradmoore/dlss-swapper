@@ -58,6 +58,11 @@ internal class DLLManager
                     var manifestFileInfo = new FileInfo(manifestFile);
                     var buildDateInUniversalTime = buildDate.ToUniversalTime();
 
+#if DEBUG
+                    // For debug builds, don't keep deploying static_manifest.json
+                    buildDateInUniversalTime = buildDateInUniversalTime.AddDays(-50);
+#endif
+
                     if (buildDateInUniversalTime > manifestFileInfo.LastWriteTimeUtc)
                     {
                         using (var staticManifestStream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DLSS_Swapper.Assets.static_manifest.json"))

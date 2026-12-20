@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Debug_Portable" />
+    <BuildType Name="Release" />
+    <BuildType Name="Release_Portable" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="src/DLSS Swapper.csproj">
+    <Platform Project="x64" />
+  </Project>
+</Solution>

@@ -17,18 +17,89 @@ Var UninstLog
 
 Var DEFAULT_INSTALL_PATH
 
-Function .onInit
-  ; Set default install location
-  StrCpy $INSTDIR "$PROGRAMFILES64\DLSS Swapper\"
-  ; The missing \ is intentional
-  StrCpy $DEFAULT_INSTALL_PATH "$PROGRAMFILES64\DLSS Swapper"
-  ClearErrors
-  ReadRegStr $0 SHCTX "${UNINST_KEY}" "InstallLocation"
-  ${If} ${Errors}
-    ; No-op
-  ${Else}
-    StrCpy $INSTDIR "$0\"
+!macro NormalizeInstDir
+  StrLen $2 $INSTDIR
+  ${If} $2 > 3
+    StrCpy $1 $INSTDIR "" -1
+    ${If} $1 == "\"
+      StrCpy $INSTDIR $INSTDIR -1
+    ${EndIf}
   ${EndIf}
+!macroend
+
+!macro EnsureDlssInstallDir
+  !insertmacro NormalizeInstDir
+  ${StrContains} $0 "dlss" $INSTDIR
+  ${If} $0 == ""
+    StrCpy $1 $INSTDIR "" -1
+    ${If} $1 == "\"
+      StrCpy $1 "DLSS Swapper"
+      StrCpy $INSTDIR "$INSTDIR$1"
+    ${Else}
+      StrCpy $INSTDIR "$INSTDIR\DLSS Swapper"
+    ${EndIf}
+  ${EndIf}
+!macroend
+
+; Delete only files and empty directories recorded in uninstall.log (never recursively deleting INSTDIR).
+!macro RemoveLoggedFilesFromInstDir
+  !define _RLF_ID ${__LINE__}
+  Push $R0
+  Push $R1
+  SetFileAttributes "$INSTDIR\${UninstLog}" NORMAL
+  ClearErrors
+  FileOpen $UninstLog "$INSTDIR\${UninstLog}" r
+  ${IfNot} ${Errors}
+    StrCpy $R1 -1
+    _rlf_count_${_RLF_ID}:
+      ClearErrors
+      FileRead $UninstLog $R0
+      IntOp $R1 $R1 + 1
+      StrCpy $R0 $R0 -2
+      Push $R0
+      IfErrors 0 _rlf_count_${_RLF_ID}
+    Pop $R0
+
+    _rlf_loop_${_RLF_ID}:
+      StrCmp $R1 0 _rlf_done_${_RLF_ID}
+      Pop $R0
+      ${If} $R0 != ""
+        IfFileExists "$INSTDIR\$R0\*.*" _rlf_dir_${_RLF_ID} 0
+        IfFileExists "$INSTDIR\$R0" _rlf_file_${_RLF_ID} _rlf_next_${_RLF_ID}
+        _rlf_dir_${_RLF_ID}:
+          RMDir "$INSTDIR\$R0"
+          Goto _rlf_next_${_RLF_ID}
+        _rlf_file_${_RLF_ID}:
+          Delete "$INSTDIR\$R0"
+        _rlf_next_${_RLF_ID}:
+      ${EndIf}
+      IntOp $R1 $R1 - 1
+      Goto _rlf_loop_${_RLF_ID}
+    _rlf_done_${_RLF_ID}:
+    FileClose $UninstLog
+  ${EndIf}
+  Delete "$INSTDIR\${UninstLog}"
+  Pop $R1
+  Pop $R0
+  !undef _RLF_ID
+!macroend
+
+Function .onInit
+  ; Default install location (without trailing backslash).
+  StrCpy $DEFAULT_INSTALL_PATH "$PROGRAMFILES64\DLSS Swapper"
+
+  ; Preserve an explicit command-line /D=... target; otherwise reuse existing InstallLocation or default.
+  ${If} $INSTDIR == ""
+    StrCpy $INSTDIR "$DEFAULT_INSTALL_PATH"
+    ClearErrors
+    ReadRegStr $0 SHCTX "${UNINST_KEY}" "InstallLocation"
+    ${IfNot} ${Errors}
+      ${If} $0 != ""
+        StrCpy $INSTDIR "$0"
+      ${EndIf}
+    ${EndIf}
+  ${EndIf}
+  !insertmacro NormalizeInstDir
 
   FindProcDLL::FindProc "DLSS Swapper.exe"
 
@@ -56,26 +127,33 @@ FunctionEnd
 ; See issue #169 for what the consequences are if a user selects a directory
 ; to install to which already contains other files.
 Function .onVerifyInstDir
-  ${StrContains} $0 "dlss" $INSTDIR
-  StrCmp $0 "" badPath
-    Goto done
-  badPath:
-    StrCpy $INSTDIR "$INSTDIR\DLSS Swapper\"
-  done:
+  !insertmacro EnsureDlssInstallDir
 FunctionEnd
 
-
-Function OnInstFilesPre
-  ; If the install directory does not contain "dlss" in it we should
-  ; probably add it to keep the user safe. See issue #169 as to why
-  ; this is useful.
+; Block installing over a portable folder (StoredData present, or existing app without uninstall.log)
+; before entering the InstFiles page so interactive users can pick a separate folder safely.
+Function OnDirectoryPageLeave
+  !insertmacro NormalizeInstDir
   ${StrContains} $0 "dlss" $INSTDIR
-  StrCmp $0 "" badPath
-    Goto done
-  badPath:
-    StrCpy $INSTDIR "$INSTDIR\DLSS Swapper\"
+  ${If} $0 == ""
+    !insertmacro EnsureDlssInstallDir
     MessageBox MB_OK "Install path updated to $INSTDIR"
-  done:
+  ${EndIf}
+
+  IfFileExists "$INSTDIR\StoredData\*.*" PortableBlocked 0
+  IfFileExists "$INSTDIR\StoredData" PortableBlocked 0
+  IfFileExists "$INSTDIR\DLSS Swapper.exe" 0 DirectorySafe
+    IfFileExists "$INSTDIR\${UninstLog}" DirectorySafe UnmanagedBlocked
+
+  PortableBlocked:
+    MessageBox MB_OK|MB_ICONSTOP 'Cannot install into "$INSTDIR" because it contains a portable StoredData folder.$\r$\n$\r$\nInstalling over a portable folder is blocked to protect your database, settings, and downloaded/imported DLLs. Back up StoredData or choose a separate installation folder.'
+    Abort
+
+  UnmanagedBlocked:
+    MessageBox MB_OK|MB_ICONSTOP 'Cannot install into "$INSTDIR" because it contains an existing portable or unmanaged copy of DLSS Swapper (missing ${UninstLog}).$\r$\n$\r$\nPlease choose a separate installation folder.'
+    Abort
+
+  DirectorySafe:
 FunctionEnd
 
 
@@ -104,8 +182,8 @@ VIAddVersionKey "FileVersion" "1.2.8.0"
 
 ; Pages
 !insertmacro MUI_PAGE_WELCOME
+!define MUI_PAGE_CUSTOMFUNCTION_LEAVE OnDirectoryPageLeave
 !insertmacro MUI_PAGE_DIRECTORY
-!define MUI_PAGE_CUSTOMFUNCTION_PRE OnInstFilesPre
 !insertmacro MUI_PAGE_INSTFILES
  
 
@@ -138,20 +216,12 @@ VIAddVersionKey "FileVersion" "1.2.8.0"
   File "/oname=${FileName}" "${FullFileName}"
 !macroend
 
-
-Section -openlogfile
-  CreateDirectory "$INSTDIR"
-  IfFileExists "$INSTDIR\${UninstLog}" +3
-    FileOpen $UninstLog "$INSTDIR\${UninstLog}" w
-  Goto +4
-    SetFileAttributes "$INSTDIR\${UninstLog}" NORMAL
-    FileOpen $UninstLog "$INSTDIR\${UninstLog}" a
-    FileSeek $UninstLog 0 END
-SectionEnd
-
  
-; start default section
+; start default section — run all safety checks before creating $INSTDIR or touching uninstall.log
 Section
+
+  ; Enforce "dlss" path safety even on silent /S /D=... installs.
+  !insertmacro EnsureDlssInstallDir
 
   FindProcDLL::FindProc "DLSS Swapper.exe"
   StrCmp $R0 0 NotRunning
@@ -160,30 +230,45 @@ Section
     Quit
   NotRunning:
 
-  ; set the installation directory as the destination for the following actions
-  SetOutPath $INSTDIR
-  
-  ; Check if the install already directory exists
-  ; We can't just check the directory exists as the directory is created by creating the uninstall.log file
-  IfFileExists "$INSTDIR\DLSS Swapper.exe" InstallProbablyExists Install
+  ; Hard guard: never overwrite or clean a folder containing portable StoredData.
+  IfFileExists "$INSTDIR\StoredData\*.*" BlockPortableData 0
+  IfFileExists "$INSTDIR\StoredData" BlockPortableData 0
+  Goto CheckExistingApp
 
-  InstallProbablyExists:
+  BlockPortableData:
+    MessageBox MB_OK|MB_ICONSTOP 'Cannot install into "$INSTDIR" because it contains a portable StoredData folder.$\r$\n$\r$\nBack up StoredData and install DLSS Swapper into a separate directory.' /SD IDOK
+    SetErrorLevel 3
+    Quit
 
-    ; If INSTDIR is the default, don't bother promoting to make the upgrade experience easier for existing users. We will just delete it.
-    ; This is to fix issues with users using non-default locations and somehow
-    ; set their install to C:\Windows\ or something
-    StrCmp $INSTDIR $DEFAULT_INSTALL_PATH DeleteOldInstallFiles PromptToDeleteOldInstallFiles
-    
-    PromptToDeleteOldInstallFiles:
-      ; Prompt if it is ok to delete existing directory. This is true by default on silent installs
-      MessageBox MB_YESNO|MB_ICONEXCLAMATION 'The directory "$INSTDIR" already exists. Existing app will be uninstalled. Your existing imported and downloaded DLLs will remain. Do you want to continue?' /SD IDYES IDYES DeleteOldInstallFiles
+  CheckExistingApp:
+  ; Check if an existing DLSS Swapper binary is already present in $INSTDIR.
+  IfFileExists "$INSTDIR\DLSS Swapper.exe" ExistingAppFound FreshInstall
+
+  ExistingAppFound:
+    ; Reject portable or unmanaged installs that lack an installer-generated uninstall.log.
+    IfFileExists "$INSTDIR\${UninstLog}" ExistingManagedInstall 0
+      MessageBox MB_OK|MB_ICONSTOP 'Cannot install into "$INSTDIR" because it contains an existing portable or unmanaged copy of DLSS Swapper (missing ${UninstLog}).$\r$\n$\r$\nPlease choose a separate installation directory.' /SD IDOK
+      SetErrorLevel 3
       Quit
 
-    ; Delete the existing install directory
-    DeleteOldInstallFiles:
-      RMDir /r "$INSTDIR"
+  ExistingManagedInstall:
+    ; If INSTDIR is the default, don't bother prompting to make the upgrade experience easier for existing users.
+    StrCmp $INSTDIR $DEFAULT_INSTALL_PATH UpgradeManagedInstall PromptUpgradeCustomPath
 
-  Install:
+    PromptUpgradeCustomPath:
+      ; Prompt if it is ok to upgrade the existing managed directory. This is true by default on silent installs.
+      MessageBox MB_YESNO|MB_ICONEXCLAMATION 'The directory "$INSTDIR" already exists. Existing app will be uninstalled. Your existing imported and downloaded DLLs will remain. Do you want to continue?' /SD IDYES IDYES UpgradeManagedInstall
+      Quit
+
+    UpgradeManagedInstall:
+      ; Remove only files and empty directories recorded by the previous NSIS install.
+      !insertmacro RemoveLoggedFilesFromInstDir
+
+  FreshInstall:
+
+  CreateDirectory "$INSTDIR"
+  SetOutPath $INSTDIR
+  FileOpen $UninstLog "$INSTDIR\${UninstLog}" w
 
   ; Adds files from list that was auto-generated by build_Installer.ps1
   !include "FileList.nsh"
@@ -191,6 +276,10 @@ Section
   ; create the uninstaller
   WriteUninstaller "$INSTDIR\uninstall.exe"
   FileWrite $UninstLog "uninstall.exe$\r$\n"
+
+  ; Close the log file off and set it as a readonly hidden system file.
+  FileClose $UninstLog
+  SetFileAttributes "$INSTDIR\${UninstLog}" READONLY|SYSTEM|HIDDEN
 
   ; Calculate install size. This will be updated in app to include data from LOCALAPPDATA\DLSS Swapper
   ${GetSize} "$INSTDIR" "/S=0K" $0 $1 $2
@@ -211,57 +300,16 @@ Section
 SectionEnd
 
 
-; Close the log file off and set it as a readonly hidden system file.
-Section -closelogfile
-  FileClose $UninstLog
-  SetFileAttributes "$INSTDIR\${UninstLog}" READONLY|SYSTEM|HIDDEN
-SectionEnd
-
-
 ; uninstaller section start
 Section "Uninstall"
 
   ;Can't uninstall if uninstall log is missing!
   IfFileExists "$INSTDIR\${UninstLog}" +3
-    MessageBox MB_OK|MB_ICONSTOP "${UninstLog} not found.$\r$\nUninstallation cannot proceed."
+    MessageBox MB_OK|MB_ICONSTOP "${UninstLog} not found.$\r$\nUninstallation cannot proceed." /SD IDOK
       Abort
- 
-  Push $R0
-  Push $R1
-  Push $R2
-  SetFileAttributes "$INSTDIR\${UninstLog}" NORMAL
-  FileOpen $UninstLog "$INSTDIR\${UninstLog}" r
-  StrCpy $R1 -1
- 
-  GetLineCount:
-    ClearErrors
-    FileRead $UninstLog $R0
-    IntOp $R1 $R1 + 1
-    StrCpy $R0 $R0 -2
-    Push $R0   
-    IfErrors 0 GetLineCount
- 
-  Pop $R0
- 
-  LoopRead:
-    StrCmp $R1 0 LoopDone
-    Pop $R0
- 
-    IfFileExists "$INSTDIR\$R0\*.*" 0 +3
-      RMDir "$INSTDIR\$R0"  #is dir
-    Goto +3
-    IfFileExists "$INSTDIR\$R0" 0 +2
-      Delete "$INSTDIR\$R0" #is file
 
-    IntOp $R1 $R1 - 1
-    Goto LoopRead
-  LoopDone:
-  FileClose $UninstLog
-  Delete "$INSTDIR\${UninstLog}"
+  !insertmacro RemoveLoggedFilesFromInstDir
   RMDir "$INSTDIR"
-  Pop $R2
-  Pop $R1
-  Pop $R0
 
   ; Remove downloaded and imported DLSS dlls.
   RMDir /r "$LOCALAPPDATA\DLSS Swapper\"
